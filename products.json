@@ -1,9 +1,10 @@
 {
  "store": "Comprinhas DaBru",
  "groupInviteUrl": "https://chat.whatsapp.com/CBpE5RWCf9c3JlpqDLDjq4",
- "updatedAt": "2026-11-28T18:00:00.906Z",
+ "updatedAt": "2026-11-28T18:36:45.012Z",
  "products": [
   {
+   "addedAt": 1795888800891,
    "discount": 33,
    "id": "shopee-22699684273",
    "image": "https://down-br.img.susercontent.com/file/br-11134207-820m5-msgd4t6cum869e",
@@ -17,10 +18,10 @@
    "rating": 4.9,
    "sales": 1000,
    "shop": "Z4 auto",
-   "shopId": "629742320",
-   "addedAt": 1795888800891
+   "shopId": "629742320"
   },
   {
+   "addedAt": 1795888800891,
    "discount": 44,
    "id": "shopee-22797891574",
    "image": "https://down-br.img.susercontent.com/file/sg-11134201-8257y-mtsbpfu4wglh58",
@@ -34,10 +35,10 @@
    "rating": 4.9,
    "sales": 2000,
    "shop": "Loja Prolar",
-   "shopId": "577639545",
-   "addedAt": 1795888800891
+   "shopId": "577639545"
   },
   {
+   "addedAt": 1795888800891,
    "discount": 50,
    "id": "shopee-54518040680",
    "image": "https://down-br.img.susercontent.com/file/sg-11134201-825b2-mt9dsyu1wcg234",
@@ -51,10 +52,10 @@
    "rating": 3.6,
    "sales": 975,
    "shop": "Ayellowcat Loja Artigos Domésticos",
-   "shopId": "217841041",
-   "addedAt": 1795888800891
+   "shopId": "217841041"
   },
   {
+   "addedAt": 1795888800891,
    "discount": 0,
    "id": "shopee-58211596691",
    "image": "https://down-br.img.susercontent.com/file/br-11134207-820lp-mtigoarlkwsg92",
@@ -68,10 +69,10 @@
    "rating": 4.9,
    "sales": 1000,
    "shop": "MPKSHOP",
-   "shopId": "1502862522",
-   "addedAt": 1795888800891
+   "shopId": "1502862522"
   },
   {
+   "addedAt": 1795888800891,
    "discount": 0,
    "id": "shopee-22396383290",
    "image": "https://down-br.img.susercontent.com/file/br-11134207-820lk-mvemroj63ym90c",
@@ -85,8 +86,7 @@
    "rating": 4.8,
    "sales": 2000,
    "shop": "Ferfestt",
-   "shopId": "345674543",
-   "addedAt": 1795888800891
+   "shopId": "345674543"
   },
   {
    "addedAt": 1795881416467,
