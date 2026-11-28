@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comprinhas DaBru — Grupo de Achadinhos</title>
+<meta name="description" content="Entre no grupo de achadinhos da Bru: ofertas da Shopee e Mercado Livre todo dia, com preço baixo de verdade.">
+<meta name="robots" content="noindex">
+
+<!-- ================== CONFIGURAÇÃO (edite só aqui) ================== -->
+<script>
+  var PIXEL_ID   = "1466997141542111";               // ex: 1234567890123456
+  var LINK_GRUPO = "https://chat.whatsapp.com/CBpE5RWCf9c3JlpqDLDjq4";   // link de convite do grupo
+</script>
+<!-- ================================================================= -->
+
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', PIXEL_ID);
+fbq('track', 'PageView');
+</script>
+
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    background:linear-gradient(180deg,#fff6f0 0%,#ffe6d6 100%);
+    color:#3a2a22;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;
+  }
+  .card{
+    background:#fff;max-width:420px;width:100%;border-radius:28px;padding:36px 28px 28px;
+    text-align:center;box-shadow:0 12px 40px rgba(255,90,31,.15);
+  }
+  .avatar{
+    width:112px;height:112px;border-radius:50%;margin:0 auto 16px;
+    background:#ffe0cc center/cover no-repeat;border:4px solid #fff;
+    box-shadow:0 0 0 4px #ff7a3d;display:flex;align-items:center;justify-content:center;font-size:48px;
+  }
+  h1{font-size:26px;line-height:1.2;margin-bottom:6px}
+  h1 span{color:#f2541b}
+  .sub{font-size:16px;color:#7a6458;margin-bottom:22px}
+  ul{list-style:none;text-align:left;margin:0 auto 26px;max-width:320px}
+  li{font-size:15px;padding:8px 0;border-bottom:1px dashed #f7d9c8}
+  li:last-child{border:0}
+  .btn{
+    display:flex;align-items:center;justify-content:center;gap:10px;width:100%;
+    background:#25d366;color:#fff;font-size:18px;font-weight:700;text-decoration:none;
+    padding:18px;border-radius:999px;border:0;cursor:pointer;
+    box-shadow:0 8px 20px rgba(37,211,102,.35);animation:pulse 2s infinite;
+  }
+  .btn svg{width:24px;height:24px;fill:#fff}
+  @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.03)}}
+  .note{font-size:13px;color:#a08d82;margin-top:14px}
+</style>
+</head>
+<body>
+  <main class="card">
+    <!-- Troque o emoji pela foto/avatar: style="background-image:url('avatar-bru.png')" e apague o 🛍️ -->
+    <div class="avatar">🛍️</div>
+    <h1>Comprinhas <span>DaBru</span></h1>
+    <p class="sub">O grupo de achadinhos que eu mesma uso 💗</p>
+
+    <ul>
+      <li>🔥 Ofertas da Shopee e Mercado Livre todo dia</li>
+      <li>💸 Só preço baixo de verdade, testado por mim</li>
+      <li>🎟️ Cupons e promoções relâmpago primeiro</li>
+      <li>🔕 Grupo só de ofertas, sem conversa</li>
+    </ul>
+
+    <a id="entrar" class="btn" href="#">
+      <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>
+      Entrar no grupo grátis
+    </a>
+    <p class="note">Toque no botão e confirme no WhatsApp</p>
+  </main>
+
+<script>
+  document.getElementById('entrar').addEventListener('click', function (e) {
+    e.preventDefault();
+    var foi = false;
+    function ir(){ if(!foi){ foi = true; window.location.href = LINK_GRUPO; } }
+    try { fbq('track', 'Lead', {content_name: 'grupo_whatsapp'}, {eventCallback: ir}); } catch (err) {}
+    setTimeout(ir, 600); // garante o redirecionamento mesmo se o Pixel demorar
+  });
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1466997141542111&ev=PageView&noscript=1"/></noscript>
+</body>
+</html>
