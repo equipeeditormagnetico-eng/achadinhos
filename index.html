@@ -2,128 +2,412 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Achadinhos – ofertas do dia</title>
-<meta name="description" content="Os produtos mais vendidos e com os melhores descontos, atualizados todo dia.">
-<meta property="og:title" content="Achadinhos – ofertas do dia">
-<meta property="og:description" content="Os produtos mais vendidos e com os melhores descontos, atualizados todo dia.">
-<meta name="theme-color" content="#EE4D2D">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Comprinhas DaBru – achadinhos do dia</title>
+<meta name="description" content="Os achadinhos mais vendidos e com os maiores descontos da Shopee e do Mercado Livre, escolhidos todo dia pela Bru.">
+<meta property="og:title" content="Comprinhas DaBru – achadinhos do dia">
+<meta property="og:description" content="Os achadinhos mais vendidos e com os maiores descontos, escolhidos todo dia pela Bru 💗">
+<meta property="og:image" content="brand/avatar.png">
+<meta name="theme-color" content="#1E2A5A">
+<link rel="icon" href="brand/avatar.png">
+<link rel="apple-touch-icon" href="brand/avatar.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
-  :root { --o: #EE4D2D; --o2: #FF7337; --ml: #FFE600; --ink: #1F1A17; --mut: #7A6F69; --line: #F2E6DF; --bg: #FFF8F4; }
-  * { box-sizing: border-box; }
-  body { margin: 0; font: 15px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color: var(--ink); background: var(--bg); }
+  :root {
+    --creme: #FFF8F1; --rosa: #FF4F8B; --rosa-claro: #FFD9E6;
+    --marinho: #1E2A5A; --marinho-2: #2A3770; --amarelo: #FFC93C; --verde: #22C08A;
+    --cinza: #8A8397; --linha: #F3E7EC; --ml: #FFE600;
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; font: 15px/1.4 Nunito, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color: var(--marinho); background: var(--creme); padding-bottom: 86px; }
   a { color: inherit; text-decoration: none; }
-  header { background: linear-gradient(120deg, var(--o), var(--o2)); color: #fff; padding: 26px 18px 64px; }
-  .wrap { max-width: 1100px; margin: 0 auto; }
-  header h1 { margin: 0; font-size: clamp(26px, 6vw, 40px); letter-spacing: -.02em; }
-  header p { margin: 6px 0 0; opacity: .92; }
-  .join { display: inline-flex; align-items: center; gap: 8px; margin-top: 14px; background: #fff; color: #128C7E; font-weight: 700; padding: 10px 16px; border-radius: 99px; }
-  .tools { max-width: 1100px; margin: -40px auto 0; padding: 0 14px; position: sticky; top: 8px; z-index: 5; }
-  .bar { background: #fff; border-radius: 18px; box-shadow: 0 10px 30px rgba(120,40,10,.12); padding: 12px; }
-  .bar input { width: 100%; border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; font: inherit; }
-  .chips { display: flex; gap: 8px; overflow-x: auto; margin-top: 10px; padding-bottom: 2px; scrollbar-width: none; }
-  .chip { flex: none; border: 1px solid var(--line); background: #fff; border-radius: 99px; padding: 7px 14px; font: inherit; font-size: 14px; cursor: pointer; }
-  .chip.on { background: var(--ink); color: #fff; border-color: var(--ink); }
-  .meta { max-width: 1100px; margin: 14px auto 6px; padding: 0 16px; color: var(--mut); font-size: 13px; }
-  .grid { max-width: 1100px; margin: 0 auto; padding: 0 14px 40px; display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(165px, 1fr)); }
-  .p { background: #fff; border-radius: 16px; overflow: hidden; border: 1px solid var(--line); display: flex; flex-direction: column; transition: transform .15s, box-shadow .15s; }
-  .p:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(120,40,10,.10); }
-  .ph { position: relative; aspect-ratio: 1; background: #fff; }
-  .ph img { width: 100%; height: 100%; object-fit: contain; color: transparent; }
-  .off { position: absolute; top: 8px; left: 8px; background: var(--o); color: #fff; font-weight: 800; font-size: 13px; padding: 4px 8px; border-radius: 8px; }
-  .new { position: absolute; top: 8px; right: 8px; background: var(--ink); color: #fff; font-size: 11px; font-weight: 700; padding: 3px 7px; border-radius: 6px; }
-  .pf { position: absolute; bottom: 8px; left: 8px; font-size: 11px; font-weight: 700; padding: 3px 7px; border-radius: 6px; background: #FFF0EB; color: var(--o); }
-  .pf.ml { background: var(--ml); color: #2D3277; }
-  .b { padding: 10px 12px 12px; display: flex; flex-direction: column; gap: 4px; flex: 1; }
-  .n { font-size: 14px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: 2.8em; }
-  .old { color: var(--mut); text-decoration: line-through; font-size: 13px; }
-  .pr { color: var(--o); font-weight: 800; font-size: 20px; }
-  .st { color: var(--mut); font-size: 12px; }
-  .go { margin-top: auto; text-align: center; background: linear-gradient(90deg, var(--o), var(--o2)); color: #fff; font-weight: 700; padding: 10px; border-radius: 12px; margin-top: 8px; }
-  .go.ml { background: var(--ml); color: #2D3277; }
-  .empty { grid-column: 1/-1; text-align: center; color: var(--mut); padding: 50px 0; }
-  footer { text-align: center; color: var(--mut); font-size: 12px; padding: 0 20px 30px; }
+  button { font: inherit; cursor: pointer; border: 0; background: none; color: inherit; }
+  .fd { font-family: Fredoka, Nunito, system-ui, sans-serif; }
+  .wrap { max-width: 1100px; margin: 0 auto; padding: 0 18px; }
+
+  .top { background: var(--marinho); color: #fff; padding: 18px 0 92px; position: relative; overflow: hidden; }
+  .top::before { content: ""; position: absolute; width: 380px; height: 380px; right: -140px; top: -170px; border-radius: 50%; background: radial-gradient(circle, rgba(255,79,139,.35), transparent 70%); }
+  .hello { display: flex; align-items: center; gap: 12px; position: relative; }
+  .hello img { width: 52px; height: 52px; border-radius: 50%; background: var(--rosa-claro); border: 2px solid var(--rosa); }
+  .hello small { display: block; color: #C9CDE6; font-size: 13px; }
+  .hello b { font: 700 20px Fredoka, sans-serif; letter-spacing: .2px; }
+  .hello b span { color: var(--rosa); }
+  .wa { margin-left: auto; display: inline-flex; align-items: center; gap: 6px; background: #25D366; color: #fff; font-weight: 800; font-size: 13px; padding: 9px 13px; border-radius: 999px; }
+  .wa svg { width: 18px; height: 18px; }
+  .search { display: flex; gap: 10px; margin-top: 18px; position: relative; }
+  .search label { flex: 1; display: flex; align-items: center; gap: 10px; background: var(--marinho-2); border-radius: 14px; padding: 0 14px; }
+  .search input { flex: 1; min-width: 0; background: none; border: 0; outline: 0; color: #fff; font: inherit; padding: 14px 0; }
+  .search input::placeholder { color: #A9AFD3; }
+  .search svg { width: 20px; height: 20px; flex: none; }
+  .filter { width: 50px; height: 50px; border-radius: 14px; background: var(--rosa); display: grid; place-items: center; flex: none; }
+  .filter svg { width: 22px; height: 22px; }
+  .sortmenu { position: absolute; right: 0; top: 58px; background: #fff; color: var(--marinho); border-radius: 14px; box-shadow: 0 12px 30px rgba(0,0,0,.25); padding: 6px; z-index: 30; min-width: 210px; display: none; }
+  .sortmenu.open { display: block; }
+  .sortmenu button { display: block; width: 100%; text-align: left; padding: 11px 12px; border-radius: 10px; font-weight: 700; }
+  .sortmenu button.on { background: var(--rosa-claro); color: var(--rosa); }
+
+  .promo { margin-top: -74px; position: relative; z-index: 2; }
+  .banner { display: block; position: relative; overflow: hidden; border-radius: 22px; background: var(--rosa); color: #fff; padding: 18px 150px 18px 20px; min-height: 140px; box-shadow: 0 14px 30px rgba(255,79,139,.28); }
+  .banner::after { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 12% 120%, rgba(255,255,255,.22) 0 60px, transparent 61px), radial-gradient(circle at 70% -30%, rgba(255,255,255,.14) 0 90px, transparent 91px); pointer-events: none; }
+  .pill { display: inline-block; background: var(--amarelo); color: var(--marinho); font-weight: 800; font-size: 12px; padding: 4px 10px; border-radius: 999px; }
+  .banner h2 { margin: 8px 0 4px; font: 700 clamp(22px, 6vw, 30px)/1.05 Fredoka, sans-serif; }
+  .banner p { margin: 0 0 10px; font-weight: 700; font-size: 13px; opacity: .95; }
+  .banner .cta { position: relative; z-index: 1; display: inline-block; background: #fff; color: var(--rosa); font-weight: 800; padding: 8px 14px; border-radius: 999px; font-size: 13px; }
+  .banner img { position: absolute; right: 10px; bottom: -8px; width: 140px; height: 140px; z-index: 1; filter: drop-shadow(0 8px 14px rgba(30,42,90,.25)); }
+
+  .chips { display: flex; gap: 8px; overflow-x: auto; padding: 18px 0 6px; scrollbar-width: none; }
+  .chips::-webkit-scrollbar { display: none; }
+  .chip { flex: none; padding: 8px 15px; border-radius: 12px; background: #fff; font-weight: 700; color: var(--marinho); box-shadow: inset 0 0 0 1px var(--linha); }
+  .chip.on { background: var(--rosa); color: #fff; box-shadow: none; }
+  .meta { color: var(--cinza); font-size: 13px; margin: 8px 0 12px; }
+
+  .grid { display: grid; gap: 14px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  @media (min-width: 640px) { .grid { grid-template-columns: repeat(3, 1fr); } }
+  @media (min-width: 900px) { .grid { grid-template-columns: repeat(4, 1fr); } }
+  .card { background: #fff; border-radius: 18px; padding: 8px 8px 12px; display: flex; flex-direction: column; box-shadow: 0 4px 14px rgba(30,42,90,.06); cursor: pointer; transition: transform .15s; text-align: left; }
+  .card:active { transform: scale(.98); }
+  .ph { position: relative; aspect-ratio: 1; border-radius: 14px; overflow: hidden; background: #F7F2F4; }
+  .ph img { width: 100%; height: 100%; object-fit: cover; color: transparent; }
+  .rate { position: absolute; top: 6px; right: 6px; background: rgba(30,42,90,.72); color: #fff; font-size: 11px; font-weight: 800; padding: 3px 7px; border-radius: 999px; }
+  .rate i { color: var(--amarelo); font-style: normal; }
+  .off { position: absolute; top: 6px; left: 6px; background: var(--rosa); color: #fff; font: 700 13px Fredoka, sans-serif; padding: 3px 8px; border-radius: 8px; }
+  .novo { position: absolute; bottom: 6px; left: 6px; background: var(--amarelo); color: var(--marinho); font-size: 10px; font-weight: 800; padding: 2px 7px; border-radius: 6px; }
+  .nm { font-weight: 800; font-size: 14px; margin: 9px 4px 2px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: 2.8em; line-height: 1.4; }
+  .sub { font-size: 12px; color: var(--cinza); margin: 0 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .row { display: flex; align-items: flex-end; justify-content: space-between; margin: 8px 4px 0; gap: 6px; }
+  .old { color: var(--cinza); text-decoration: line-through; font-size: 12px; display: block; }
+  .pr { font: 700 19px Fredoka, sans-serif; color: var(--marinho); }
+  .plus { width: 34px; height: 34px; border-radius: 10px; background: var(--rosa); color: #fff; display: grid; place-items: center; flex: none; }
+  .plus svg { width: 18px; height: 18px; }
+  .empty { grid-column: 1/-1; text-align: center; color: var(--cinza); padding: 40px 0; }
+  .empty img { width: 90px; }
+
+  .sec-t { display: flex; align-items: baseline; justify-content: space-between; margin: 28px 0 12px; }
+  .sec-t h3 { margin: 0; font: 700 22px Fredoka, sans-serif; }
+  .coupons { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+  .cp { display: flex; background: #fff; border-radius: 16px; overflow: hidden; box-shadow: 0 4px 14px rgba(30,42,90,.06); }
+  .cp .l { background: var(--rosa); color: #fff; width: 104px; flex: none; display: grid; place-items: center; text-align: center; font: 700 20px/1.05 Fredoka, sans-serif; padding: 10px; }
+  .cp .l.green { background: var(--verde); }
+  .cp .rr { padding: 12px 14px; flex: 1; border-left: 2px dashed var(--rosa-claro); }
+  .cp b { display: block; font-size: 14px; }
+  .cp small { color: var(--cinza); display: block; margin: 2px 0 8px; font-size: 12px; }
+  .cp .get { display: inline-block; background: var(--rosa-claro); color: var(--rosa); font-weight: 800; font-size: 12px; padding: 6px 12px; border-radius: 999px; }
+  .cp .code { font-family: Fredoka, sans-serif; letter-spacing: .5px; }
+
+  footer { text-align: center; color: var(--cinza); font-size: 12px; padding: 28px 20px 10px; }
+
+  .nav { position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; background: #fff; box-shadow: 0 -6px 24px rgba(30,42,90,.08); border-radius: 22px 22px 0 0; padding: 10px 0 calc(10px + env(safe-area-inset-bottom)); }
+  .nav .in { max-width: 480px; margin: 0 auto; display: flex; justify-content: space-around; }
+  .nav a { display: flex; flex-direction: column; align-items: center; gap: 3px; font-size: 11px; font-weight: 700; color: #B7B2C2; padding: 2px 14px; }
+  .nav a svg { width: 24px; height: 24px; }
+  .nav a.on { color: var(--rosa); }
+
+  .det { position: fixed; inset: 0; z-index: 40; background: var(--creme); overflow-y: auto; transform: translateY(100%); transition: transform .28s ease; padding-bottom: 120px; }
+  .det.open { transform: none; }
+  .det-in { max-width: 560px; margin: 0 auto; padding: 14px 18px; }
+  .det-h { display: flex; align-items: center; justify-content: space-between; height: 48px; }
+  .det-h h4 { margin: 0; font: 700 18px Fredoka, sans-serif; }
+  .ib { width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; background: #fff; box-shadow: 0 2px 8px rgba(30,42,90,.08); }
+  .ib svg { width: 22px; height: 22px; }
+  .det-img { margin-top: 10px; aspect-ratio: 1; border-radius: 20px; overflow: hidden; background: #fff; }
+  .det-img img { width: 100%; height: 100%; object-fit: contain; color: transparent; }
+  .det h1 { font: 700 21px/1.25 Fredoka, sans-serif; margin: 16px 0 4px; }
+  .det .pf { font-size: 13px; color: var(--cinza); }
+  .det .stars { display: flex; align-items: center; gap: 6px; margin-top: 8px; font-weight: 800; }
+  .det .stars i { color: var(--amarelo); font-style: normal; font-size: 18px; }
+  .det .stars span { color: var(--cinza); font-weight: 600; font-size: 13px; }
+  .det hr { border: 0; border-top: 1px solid var(--linha); margin: 16px 0; }
+  .det h5 { margin: 0 0 8px; font: 700 16px Fredoka, sans-serif; }
+  .det p { margin: 0; color: #5D5873; }
+  .save { display: flex; gap: 10px; flex-wrap: wrap; }
+  .save div { flex: 1; min-width: 120px; background: #fff; border-radius: 14px; padding: 10px 12px; box-shadow: inset 0 0 0 1px var(--linha); }
+  .save div small { display: block; color: var(--cinza); font-size: 12px; }
+  .save div b { font: 700 18px Fredoka, sans-serif; }
+  .save .hl { box-shadow: inset 0 0 0 2px var(--rosa); background: #FFF2F6; }
+  .save .hl b { color: var(--rosa); }
+  .cpbox { margin-top: 12px; background: #E8FAF3; border-radius: 14px; padding: 12px 14px; color: #0F6B4C; font-weight: 700; font-size: 14px; }
+  .buy { position: fixed; left: 0; right: 0; bottom: 0; z-index: 41; background: #fff; border-radius: 22px 22px 0 0; box-shadow: 0 -6px 24px rgba(30,42,90,.1); padding: 14px 18px calc(14px + env(safe-area-inset-bottom)); transform: translateY(110%); transition: transform .28s ease; }
+  .buy.open { transform: none; }
+  .buy .in { max-width: 560px; margin: 0 auto; display: flex; align-items: center; gap: 16px; }
+  .buy small { color: var(--cinza); display: block; font-size: 12px; }
+  .buy .p { font: 700 22px Fredoka, sans-serif; color: var(--rosa); }
+  .buy a { flex: 1; text-align: center; background: var(--rosa); color: #fff; font: 600 17px Fredoka, sans-serif; padding: 15px; border-radius: 16px; }
+  .buy a.ml { background: var(--ml); color: #2D3277; }
 </style>
 </head>
 <body>
-<header>
+
+<header class="top" id="topo">
   <div class="wrap">
-    <h1 id="store">Achadinhos</h1>
-    <p>Os mais vendidos e os maiores descontos, atualizados todo dia.</p>
-    <a id="join" class="join" href="#" target="_blank" rel="noopener" hidden>💬 Entrar no grupo de ofertas</a>
+    <div class="hello">
+      <img src="brand/avatar.png" alt="Bru">
+      <div><small id="hi">Olá! Eu sou a Bru 💗</small><b class="fd" id="brand">Comprinhas <span>DaBru</span></b></div>
+      <a class="wa" id="wa" href="#" target="_blank" rel="noopener" hidden>
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Z"/></svg>
+        Grupo
+      </a>
+    </div>
+    <div class="search">
+      <label>
+        <svg viewBox="0 0 24 24" fill="none" stroke="#A9AFD3" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="q" type="search" placeholder="Buscar achadinho (fone, panela…)" autocomplete="off">
+      </label>
+      <button class="filter" id="filterBtn" aria-label="Ordenar">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg>
+      </button>
+      <div class="sortmenu" id="sortmenu">
+        <button data-s="recent" class="on">🆕 Mais recentes</button>
+        <button data-s="sales">🔥 Mais vendidos</button>
+        <button data-s="discount">💸 Maiores descontos</button>
+        <button data-s="cheap">⬇️ Menor preço</button>
+      </div>
+    </div>
   </div>
 </header>
 
-<div class="tools">
-  <div class="bar">
-    <input id="q" type="search" placeholder="🔎 Buscar produto (ex.: fone, panela, maquiagem)">
-    <div class="chips" id="chips">
-      <button class="chip on" data-f="all">Todos</button>
-      <button class="chip" data-f="today">🆕 De hoje</button>
-      <button class="chip" data-f="sales">🔥 Mais vendidos</button>
-      <button class="chip" data-f="discount">💸 Maiores descontos</button>
-      <button class="chip" data-f="cheap">Até R$ 50</button>
-      <button class="chip" data-f="shopee">Shopee</button>
-      <button class="chip" data-f="ml">Mercado Livre</button>
-    </div>
-  </div>
-</div>
+<main class="wrap">
+  <section class="promo">
+    <a class="banner" id="banner" href="#cupons">
+      <span class="pill" id="bPill">ACHADINHOS DO DIA</span>
+      <h2 id="bTitle">Os mais vendidos com desconto</h2>
+      <p id="bText">Escolhidos a dedo todo dia pela Bru</p>
+      <span class="cta" id="bCta">Ver ofertas</span>
+      <img src="brand/avatar.png" alt="">
+    </a>
+  </section>
 
-<div class="meta" id="meta">Carregando ofertas…</div>
-<main class="grid" id="grid"></main>
-<footer>Os links desta página são links de afiliado: podemos receber uma comissão pelas compras, sem custo extra para você. Preços e estoque podem mudar a qualquer momento.</footer>
+  <nav class="chips" id="chips">
+    <button class="chip on" data-f="all">Todos</button>
+    <button class="chip" data-f="today">🆕 De hoje</button>
+    <button class="chip" data-f="cheap">Até R$ 50</button>
+    <button class="chip" data-f="coupon">🎟️ Com cupom</button>
+    <button class="chip" data-f="shopee">Shopee</button>
+    <button class="chip" data-f="ml">Mercado Livre</button>
+  </nav>
+  <div class="meta" id="meta">Carregando achadinhos…</div>
+  <section class="grid" id="grid"></section>
+
+  <section id="cupons" hidden>
+    <div class="sec-t"><h3>🎟️ Cupons ativos</h3><small class="meta" id="cpMeta"></small></div>
+    <div class="coupons" id="coupons"></div>
+  </section>
+
+  <footer>
+    Os links desta página são links de afiliado: podemos receber uma comissão pelas compras, sem custo extra pra você.<br>
+    Preços, cupons e estoque podem mudar a qualquer momento. 💗 Comprinhas DaBru
+  </footer>
+</main>
+
+<nav class="nav">
+  <div class="in">
+    <a href="#topo" class="on" id="navHome"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-4.5v-6h-5v6H5a1 1 0 0 1-1-1Z"/></svg>Início</a>
+    <a href="#cupons" id="navCp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 8a2 2 0 0 0 2-2h14a2 2 0 0 0 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 0-2 2H5a2 2 0 0 0-2-2v-2a2 2 0 0 0 0-4Z"/></svg>Cupons</a>
+    <a href="#" id="navWa" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20 12a8 8 0 0 1-11.8 7L4 20l1.1-4A8 8 0 1 1 20 12Z"/></svg>Grupo</a>
+  </div>
+</nav>
+
+<section class="det" id="det" aria-hidden="true">
+  <div class="det-in">
+    <div class="det-h">
+      <button class="ib" id="back" aria-label="Voltar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="m15 5-7 7 7 7"/></svg></button>
+      <h4>Detalhe</h4>
+      <button class="ib" id="share" aria-label="Compartilhar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="m8.2 10.8 7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button>
+    </div>
+    <div class="det-img"><img id="dImg" alt=""></div>
+    <h1 id="dName"></h1>
+    <div class="pf" id="dPf"></div>
+    <div class="stars" id="dStars"></div>
+    <hr>
+    <h5>Quanto você economiza</h5>
+    <div class="save" id="dSave"></div>
+    <div class="cpbox" id="dCp" hidden></div>
+    <hr>
+    <h5>Sobre esta oferta</h5>
+    <p id="dDesc"></p>
+  </div>
+</section>
+<div class="buy" id="buy"><div class="in"><div><small>Preço</small><div class="p" id="bPrice"></div></div><a id="bLink" href="#" target="_blank" rel="noopener sponsored">Comprar</a></div></div>
 
 <script>
+const $ = (id) => document.getElementById(id);
 const brl = (v) => 'R$ ' + Number(v).toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-const sales = (n) => !n ? '' : n >= 1000 ? `+${(n / 1000).toLocaleString('pt-BR', { maximumFractionDigits: 1 })} mil vendidos` : `+${n} vendidos`;
-const safeUrl = (u) => /^https:\/\//.test(u || '') ? u : '#';
-let all = [], filter = 'all';
+const safe = (u) => (/^https:\/\//.test(u || '') ? u : '#');
+const sold = (n) => (!n ? '' : n >= 1000 ? `+${(n / 1000).toLocaleString('pt-BR', { maximumFractionDigits: 1 })} mil vendidos` : `+${n} vendidos`);
+const isToday = (t) => t && new Date(t).toDateString() === new Date().toDateString();
+const GO = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg>';
 
-function isToday(t) { const d = new Date(t), n = new Date(); return d.toDateString() === n.toDateString(); }
+let all = [], coupons = [], filter = 'all', sort = 'recent', current = null;
+
+function couponOff(c, price) {
+  if (c.type === 'percent') { let d = price * c.value / 100; if (c.maxDiscount > 0) d = Math.min(d, c.maxDiscount); return d; }
+  if (c.type === 'fixed') return c.value;
+  return 0;
+}
+function bestCoupon(p) {
+  const fits = coupons.filter((c) => (c.platform || 'shopee') === (p.platform || 'shopee') && !c.selectedOnly &&
+    (c.type === 'fixed' || c.type === 'percent') && !(c.minSpend > 0 && p.price < c.minSpend) && !c.shop && !c.keyword &&
+    couponOff(c, p.price) > 0 && couponOff(c, p.price) < p.price);
+  if (!fits.length) return null;
+  fits.sort((a, b) => couponOff(b, p.price) - couponOff(a, p.price));
+  return { c: fits[0], final: Math.max(0, p.price - couponOff(fits[0], p.price)) };
+}
+function cLabel(c) {
+  if (c.type === 'shipping') return 'Frete grátis';
+  if (c.type === 'cashback') return `${c.value}% de cashback`;
+  return c.type === 'percent' ? `${c.value}% OFF` : `${brl(c.value)} OFF`;
+}
+function cSub(c) {
+  const parts = [];
+  if (c.minSpend > 0) parts.push(`acima de ${brl(c.minSpend)}`);
+  if (c.maxDiscount > 0 && c.type !== 'fixed') parts.push(`até ${brl(c.maxDiscount)}`);
+  if (c.selectedOnly) parts.push('produtos selecionados');
+  return parts.join(' · ') || 'em todo o site';
+}
 
 function render() {
-  const q = document.getElementById('q').value.trim().toLowerCase();
+  const q = $('q').value.trim().toLowerCase();
   let list = all.filter((p) => !q || p.name.toLowerCase().includes(q));
   if (filter === 'today') list = list.filter((p) => isToday(p.addedAt));
-  if (filter === 'shopee') list = list.filter((p) => p.platform === 'shopee');
-  if (filter === 'ml') list = list.filter((p) => p.platform === 'ml');
   if (filter === 'cheap') list = list.filter((p) => p.price <= 50);
-  if (filter === 'sales') list = [...list].sort((a, b) => (b.sales || 0) - (a.sales || 0));
-  if (filter === 'discount') list = [...list].sort((a, b) => (b.discount || 0) - (a.discount || 0));
-  const grid = document.getElementById('grid');
-  if (!list.length) { grid.innerHTML = '<div class="empty">Nenhuma oferta encontrada por aqui. 😕</div>'; return; }
-  grid.innerHTML = list.map((p) => {
+  if (filter === 'shopee') list = list.filter((p) => p.platform !== 'ml');
+  if (filter === 'ml') list = list.filter((p) => p.platform === 'ml');
+  if (filter === 'coupon') list = list.filter((p) => bestCoupon(p));
+  list = [...list];
+  if (sort === 'sales') list.sort((a, b) => (b.sales || 0) - (a.sales || 0));
+  if (sort === 'discount') list.sort((a, b) => (b.discount || 0) - (a.discount || 0));
+  if (sort === 'cheap') list.sort((a, b) => a.price - b.price);
+  const g = $('grid');
+  if (!list.length) {
+    g.innerHTML = '<div class="empty"><img src="brand/avatar.png" alt=""><p>Nenhum achadinho por aqui ainda 😕<br>Tenta outra busca!</p></div>';
+    return;
+  }
+  g.innerHTML = list.map((p) => {
     const ml = p.platform === 'ml';
-    const meta = [p.rating ? '★ ' + Number(p.rating).toLocaleString('pt-BR') : '', sales(p.sales)].filter(Boolean).join(' · ');
-    return `<a class="p" href="${esc(safeUrl(p.link))}" target="_blank" rel="noopener sponsored">
-      <div class="ph"><img loading="lazy" src="${esc(safeUrl(p.image))}" alt="${esc(p.name)}">
+    return `<button class="card" data-id="${esc(p.id)}">
+      <div class="ph"><img loading="lazy" src="${esc(safe(p.image))}" alt="${esc(p.name)}">
         ${p.discount ? `<span class="off">-${p.discount}%</span>` : ''}
-        ${isToday(p.addedAt) ? '<span class="new">NOVO</span>' : ''}
-        <span class="pf ${ml ? 'ml' : ''}">${ml ? 'Mercado Livre' : 'Shopee'}</span></div>
-      <div class="b"><div class="n">${esc(p.name)}</div>
-        ${p.oldPrice > p.price ? `<div class="old">${brl(p.oldPrice)}</div>` : ''}
-        <div class="pr">${brl(p.price)}</div>
-        ${meta ? `<div class="st">${meta}</div>` : ''}
-        <div class="go ${ml ? 'ml' : ''}">Ver oferta →</div></div></a>`;
+        ${p.rating ? `<span class="rate"><i>★</i> ${Number(p.rating).toLocaleString('pt-BR')}</span>` : ''}
+        ${isToday(p.addedAt) ? '<span class="novo">NOVO</span>' : ''}</div>
+      <div class="nm">${esc(p.name)}</div>
+      <div class="sub">${ml ? 'Mercado Livre' : 'Shopee'}${p.shop ? ' · ' + esc(p.shop) : ''}</div>
+      <div class="row"><div>${p.oldPrice > p.price ? `<span class="old">${brl(p.oldPrice)}</span>` : ''}<span class="pr">${brl(p.price)}</span></div>
+        <span class="plus">${GO}</span></div></button>`;
   }).join('');
 }
 
-document.getElementById('chips').addEventListener('click', (e) => {
+function renderCoupons() {
+  if (!coupons.length) return;
+  $('cupons').hidden = false;
+  $('cpMeta').textContent = `${coupons.length} ativo(s)`;
+  $('coupons').innerHTML = coupons.map((c) => `<div class="cp"><div class="l ${c.type === 'cashback' || c.type === 'shipping' ? 'green' : ''}">${esc(cLabel(c))}</div>
+    <div class="rr"><b>${esc(c.title || cLabel(c))}</b><small>${esc(cSub(c))}</small>
+    ${c.code ? `<span class="get">Código: <span class="code">${esc(c.code)}</span></span>` : c.link ? `<a class="get" href="${esc(safe(c.link))}" target="_blank" rel="noopener sponsored">Pegar cupom →</a>` : ''}</div></div>`).join('');
+  const score = (c) => (c.type === 'fixed' ? c.value : c.type === 'percent' ? c.value / 2 : 0);
+  const top = [...coupons].sort((a, b) => score(b) - score(a))[0];
+  $('bPill').textContent = '🎟️ CUPOM DO DIA';
+  $('bTitle').textContent = cLabel(top);
+  $('bText').textContent = cSub(top);
+  $('bCta').textContent = 'Ver cupons';
+}
+
+function openDetail(p) {
+  current = p;
+  const ml = p.platform === 'ml';
+  $('dImg').src = safe(p.image);
+  $('dImg').alt = p.name;
+  $('dName').textContent = p.name;
+  $('dPf').textContent = (ml ? 'Mercado Livre' : 'Shopee') + (p.shop ? ' · ' + p.shop : '');
+  $('dStars').innerHTML = p.rating ? `<i>★</i> ${Number(p.rating).toLocaleString('pt-BR')} <span>${esc(sold(p.sales))}</span>` : `<span>${esc(sold(p.sales))}</span>`;
+  const m = bestCoupon(p);
+  const boxes = [];
+  if (p.oldPrice > p.price) boxes.push(`<div><small>Preço normal</small><b style="text-decoration:line-through;color:#8A8397">${brl(p.oldPrice)}</b></div>`);
+  boxes.push(`<div class="${m ? '' : 'hl'}"><small>Preço agora${p.discount ? ` (-${p.discount}%)` : ''}</small><b>${brl(p.price)}</b></div>`);
+  if (m) boxes.push(`<div class="hl"><small>Com cupom</small><b>${brl(m.final)}</b></div>`);
+  $('dSave').innerHTML = boxes.join('');
+  if (m) {
+    $('dCp').hidden = false;
+    $('dCp').textContent = `🎟️ Use o cupom ${m.c.code ? m.c.code + ' ' : ''}(${cLabel(m.c)}, ${cSub(m.c)}) e pague ${brl(m.final)}.`;
+  } else $('dCp').hidden = true;
+  const eco = p.oldPrice > p.price ? ` Você economiza ${brl(p.oldPrice - p.price)} em relação ao preço normal.` : '';
+  $('dDesc').textContent = `Um dos achadinhos ${p.sales ? 'que mais vendem' : 'escolhidos'} hoje${p.rating ? `, com avaliação ${Number(p.rating).toLocaleString('pt-BR')} de 5` : ''}.${eco} O preço é da loja e pode mudar a qualquer momento, então aproveita enquanto está assim!`;
+  $('bPrice').textContent = brl(m ? m.final : p.price);
+  $('bLink').href = safe(p.link);
+  $('bLink').textContent = ml ? 'Comprar no Mercado Livre' : 'Comprar na Shopee';
+  $('bLink').className = ml ? 'ml' : '';
+  $('det').classList.add('open');
+  $('buy').classList.add('open');
+  $('det').scrollTop = 0;
+  $('det').setAttribute('aria-hidden', 'false');
+  if (location.hash !== '#p-' + p.id) history.pushState(null, '', '#p-' + p.id);
+}
+function closeDetail() {
+  $('det').classList.remove('open');
+  $('buy').classList.remove('open');
+  $('det').setAttribute('aria-hidden', 'true');
+  current = null;
+}
+
+$('grid').addEventListener('click', (e) => {
+  const c = e.target.closest('.card');
+  if (!c) return;
+  const p = all.find((x) => x.id === c.dataset.id);
+  if (p) openDetail(p);
+});
+$('back').onclick = () => (location.hash.startsWith('#p-') ? history.back() : closeDetail());
+window.addEventListener('popstate', () => { if (!location.hash.startsWith('#p-')) closeDetail(); });
+$('share').onclick = async () => {
+  if (!current) return;
+  const url = location.href.split('#')[0] + '#p-' + current.id;
+  try {
+    if (navigator.share) await navigator.share({ title: current.name, text: `Olha esse achadinho por ${brl(current.price)} 😍`, url });
+    else { await navigator.clipboard.writeText(url); $('share').style.background = '#E8FAF3'; }
+  } catch (e) {}
+};
+$('chips').addEventListener('click', (e) => {
   const b = e.target.closest('.chip'); if (!b) return;
   document.querySelectorAll('.chip').forEach((c) => c.classList.toggle('on', c === b));
   filter = b.dataset.f; render();
 });
-document.getElementById('q').addEventListener('input', render);
+$('filterBtn').onclick = (e) => { e.stopPropagation(); $('sortmenu').classList.toggle('open'); };
+$('sortmenu').addEventListener('click', (e) => {
+  e.stopPropagation();
+  const b = e.target.closest('button'); if (!b) return;
+  sort = b.dataset.s;
+  document.querySelectorAll('#sortmenu button').forEach((x) => x.classList.toggle('on', x === b));
+  $('sortmenu').classList.remove('open'); render();
+});
+document.addEventListener('click', () => $('sortmenu').classList.remove('open'));
+$('q').addEventListener('input', render);
+
+window.addEventListener('scroll', () => {
+  const cp = $('cupons');
+  const inCp = !cp.hidden && cp.getBoundingClientRect().top < window.innerHeight * 0.5;
+  $('navHome').classList.toggle('on', !inCp);
+  $('navCp').classList.toggle('on', inCp);
+}, { passive: true });
+
+const h = new Date().getHours();
+$('hi').textContent = (h < 12 ? 'Bom dia' : h < 18 ? 'Boa tarde' : 'Boa noite') + '! Eu sou a Bru 💗';
 
 fetch('products.json?t=' + Date.now()).then((r) => r.json()).then((d) => {
-  all = d.products || [];
-  if (d.store) { document.getElementById('store').textContent = d.store; document.title = d.store + ' – ofertas do dia'; }
-  if (d.groupInviteUrl && /^https:\/\/chat\.whatsapp\.com\//.test(d.groupInviteUrl)) { const j = document.getElementById('join'); j.href = d.groupInviteUrl; j.hidden = false; }
+  all = (d.products || []).filter((p) => p && p.name && p.link);
+  coupons = (d.coupons || []).filter((c) => !c.validUntil || new Date(c.validUntil + 'T23:59:59') >= new Date());
+  if (d.store) {
+    const parts = d.store.trim().split(/\s+/); const last = parts.length > 1 ? parts.pop() : '';
+    $('brand').innerHTML = `${esc(parts.join(' '))} <span>${esc(last)}</span>`;
+  }
+  if (d.groupInviteUrl && /^https:\/\/chat\.whatsapp\.com\//.test(d.groupInviteUrl)) {
+    $('wa').href = d.groupInviteUrl; $('wa').hidden = false; $('navWa').href = d.groupInviteUrl;
+  } else $('navWa').style.display = 'none';
   const up = d.updatedAt ? new Date(d.updatedAt) : null;
-  document.getElementById('meta').textContent = `${all.length} ofertas` + (up ? ` · atualizado ${up.toLocaleDateString('pt-BR')} às ${up.toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' })}` : '');
-  render();
-}).catch(() => { document.getElementById('meta').textContent = 'As ofertas estão sendo preparadas. Volte em instantes!'; });
+  $('meta').textContent = `${all.length} achadinhos` + (up ? ` · atualizado ${up.toLocaleDateString('pt-BR')} às ${up.toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' })}` : '');
+  render(); renderCoupons();
+  const m = location.hash.match(/^#p-(.+)$/);
+  if (m) { const p = all.find((x) => x.id === decodeURIComponent(m[1])); if (p) openDetail(p); }
+}).catch(() => { $('meta').textContent = 'Os achadinhos estão sendo preparados. Volte em instantes! 💗'; render(); });
 </script>
 </body>
 </html>
