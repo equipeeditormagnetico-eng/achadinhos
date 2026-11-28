@@ -1,9 +1,10 @@
 {
  "store": "Comprinhas DaBru",
  "groupInviteUrl": "https://chat.whatsapp.com/CBpE5RWCf9c3JlpqDLDjq4",
- "updatedAt": "2026-11-28T21:00:01.057Z",
+ "updatedAt": "2026-11-28T22:20:18.219Z",
  "products": [
   {
+   "addedAt": 1795899601026,
    "discount": 1,
    "id": "shopee-22393488458",
    "image": "https://down-br.img.susercontent.com/file/br-11134207-81z1k-mif1rq9emkn65f",
@@ -17,10 +18,10 @@
    "rating": 4.8,
    "sales": 10000,
    "shop": "TR LOJA - BRINDES E PERSONALIZADOS",
-   "shopId": "1025432386",
-   "addedAt": 1795899601026
+   "shopId": "1025432386"
   },
   {
+   "addedAt": 1795899601026,
    "discount": 35,
    "id": "shopee-42014168813",
    "image": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-mdn7j9cchioh69",
@@ -34,10 +35,10 @@
    "rating": 4.8,
    "sales": 10000,
    "shop": "Prismaa",
-   "shopId": "495134429",
-   "addedAt": 1795899601026
+   "shopId": "495134429"
   },
   {
+   "addedAt": 1795899601026,
    "discount": 50,
    "id": "shopee-58267719064",
    "image": "https://down-br.img.susercontent.com/file/br-11134207-820mb-msv7hhk4hds754",
@@ -51,10 +52,10 @@
    "rating": 4.7,
    "sales": 1000,
    "shop": "QCTIVA",
-   "shopId": "1862380469",
-   "addedAt": 1795899601026
+   "shopId": "1862380469"
   },
   {
+   "addedAt": 1795899601026,
    "discount": 12,
    "id": "shopee-23297914840",
    "image": "https://down-br.img.susercontent.com/file/br-11134207-820m5-ms0kbq2hneva2c",
@@ -68,10 +69,10 @@
    "rating": 4.9,
    "sales": 9000,
    "shop": "DISTRIBUIDORA BRITA",
-   "shopId": "985983419",
-   "addedAt": 1795899601026
+   "shopId": "985983419"
   },
   {
+   "addedAt": 1795899601026,
    "discount": 35,
    "id": "shopee-58263871728",
    "image": "https://down-br.img.susercontent.com/file/sg-11134201-82612-mm3f153hdssv36",
@@ -85,8 +86,7 @@
    "rating": 4.3,
    "sales": 995,
    "shop": "MagazziniShop",
-   "shopId": "1095126370",
-   "addedAt": 1795899601026
+   "shopId": "1095126370"
   },
   {
    "addedAt": 1795888800891,
@@ -260,6 +260,20 @@
   }
  ],
  "coupons": [
+  {
+   "platform": "shopee",
+   "title": "Todas as lojas",
+   "code": "",
+   "type": "percent",
+   "value": 10,
+   "maxDiscount": 10,
+   "minSpend": 0,
+   "validUntil": "2026-11-28",
+   "selectedOnly": false,
+   "shop": "",
+   "keyword": "",
+   "link": "https://shopee.com.br/m/cupom-de-desconto"
+  },
   {
    "platform": "shopee",
    "title": "Cartinhas de natal",
