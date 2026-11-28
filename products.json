@@ -1,7 +1,7 @@
 {
  "store": "Comprinhas DaBru",
  "groupInviteUrl": "https://chat.whatsapp.com/CBpE5RWCf9c3JlpqDLDjq4",
- "updatedAt": "2026-11-28T18:36:45.012Z",
+ "updatedAt": "2026-11-28T19:20:21.226Z",
  "products": [
   {
    "addedAt": 1795888800891,
@@ -172,6 +172,36 @@
    "sales": 1000,
    "shop": "F&L VERÃO PERFEITO",
    "shopId": "690466765"
+  }
+ ],
+ "coupons": [
+  {
+   "platform": "shopee",
+   "title": "Cartinhas de natal",
+   "code": "",
+   "type": "percent",
+   "value": 50,
+   "maxDiscount": 50,
+   "minSpend": 0,
+   "validUntil": "2026-11-28",
+   "selectedOnly": true,
+   "shop": "",
+   "keyword": "",
+   "link": "https://shopee.com.br/m/cupom-de-desconto"
+  },
+  {
+   "platform": "shopee",
+   "title": "Shopee doações",
+   "code": "",
+   "type": "cashback",
+   "value": 50,
+   "maxDiscount": 50,
+   "minSpend": 0,
+   "validUntil": "2026-11-28",
+   "selectedOnly": true,
+   "shop": "",
+   "keyword": "",
+   "link": "https://shopee.com.br/m/cupom-de-desconto"
   }
  ]
 }
