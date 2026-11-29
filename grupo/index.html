@@ -72,21 +72,56 @@ fbq('track', 'PageView');
       <li>🔕 Grupo só de ofertas, sem conversa</li>
     </ul>
 
-    <a id="entrar" class="btn" href="#">
+    <a id="entrar" class="btn" href="https://chat.whatsapp.com/CBpE5RWCf9c3JlpqDLDjq4">
       <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>
       Entrar no grupo grátis
     </a>
-    <p class="note">Toque no botão e confirme no WhatsApp</p>
+    <p class="note">Toque no botão e depois em <b>"Entrar na conversa"</b> no WhatsApp</p>
+
+    <div id="ajuda" class="ajuda" hidden>
+      <b>O WhatsApp não abriu?</b>
+      <a id="alt" class="btn2" href="https://chat.whatsapp.com/CBpE5RWCf9c3JlpqDLDjq4">Toque aqui para abrir o grupo</a>
+      <p id="dica-inapp">Se ainda não abrir: toque nos <b>3 pontinhos (⋮ ou …)</b> lá em cima e escolha <b>"Abrir no navegador"</b>.</p>
+    </div>
   </main>
 
+<style>
+  .ajuda{margin-top:18px;background:#fff6f0;border:2px dashed #ff7a3d;border-radius:18px;padding:14px;font-size:14px;color:#3a2a22}
+  .ajuda p{margin-top:8px;font-size:13px}
+  .btn2{display:block;margin-top:10px;background:#f2541b;color:#fff;font-weight:700;text-decoration:none;padding:12px;border-radius:999px}
+</style>
 <script>
-  document.getElementById('entrar').addEventListener('click', function (e) {
+  var CODE = LINK_GRUPO.split('/').pop();
+  var ua = navigator.userAgent || '';
+  var inApp = /FBAN|FBAV|FB_IAB|Instagram|Messenger/i.test(ua);
+  var leadEnviado = false;
+
+  function lead(){
+    if (leadEnviado) return; leadEnviado = true;
+    try { fbq('track', 'Lead', {content_name: 'grupo_whatsapp'}); } catch (err) {}
+  }
+
+  function abrirGrupo(e){
     e.preventDefault();
-    var foi = false;
-    function ir(){ if(!foi){ foi = true; window.location.href = LINK_GRUPO; } }
-    try { fbq('track', 'Lead', {content_name: 'grupo_whatsapp'}, {eventCallback: ir}); } catch (err) {}
-    setTimeout(ir, 600); // garante o redirecionamento mesmo se o Pixel demorar
-  });
+    lead();
+    // 1) tenta abrir direto o app do WhatsApp (funciona melhor dentro do Facebook/Instagram)
+    var deep = 'whatsapp://chat?code=' + CODE;
+    if (/Android/i.test(ua)) {
+      deep = 'intent://chat/?code=' + CODE + '#Intent;scheme=whatsapp;package=com.whatsapp;S.browser_fallback_url=' + encodeURIComponent(LINK_GRUPO) + ';end';
+    }
+    setTimeout(function(){ window.location.href = deep; }, 250);
+    // 2) se continuar na página, cai para o link normal e mostra a ajuda
+    setTimeout(function(){
+      if (!document.hidden) {
+        document.getElementById('ajuda').hidden = false;
+        if (!inApp) document.getElementById('dica-inapp').hidden = true;
+        window.location.href = LINK_GRUPO;
+      }
+    }, 1800);
+  }
+
+  document.getElementById('entrar').addEventListener('click', abrirGrupo);
+  document.getElementById('alt').addEventListener('click', function(){ lead(); });
 </script>
 <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=4485728834978909&ev=PageView&noscript=1"/></noscript>
 </body>
