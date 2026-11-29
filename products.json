@@ -1,9 +1,10 @@
 {
  "store": "Comprinhas DaBru",
  "groupInviteUrl": "https://chat.whatsapp.com/CBpE5RWCf9c3JlpqDLDjq4",
- "updatedAt": "2026-11-29T00:00:01.057Z",
+ "updatedAt": "2026-11-29T04:25:55.845Z",
  "products": [
   {
+   "addedAt": 1795910401037,
    "discount": 80,
    "id": "shopee-50818435964",
    "image": "https://down-br.img.susercontent.com/file/sg-11134201-825al-mtjxjmzwk4jne3",
@@ -17,10 +18,10 @@
    "rating": 4.3,
    "sales": 143,
    "shop": "Laluc Casa",
-   "shopId": "1802348245",
-   "addedAt": 1795910401037
+   "shopId": "1802348245"
   },
   {
+   "addedAt": 1795910401037,
    "discount": 10,
    "id": "shopee-22893267017",
    "image": "https://down-br.img.susercontent.com/file/br-11134207-820ll-mseahc66bsp164",
@@ -34,10 +35,10 @@
    "rating": 4.8,
    "sales": 10000,
    "shop": "U-Tensils2",
-   "shopId": "419081850",
-   "addedAt": 1795910401037
+   "shopId": "419081850"
   },
   {
+   "addedAt": 1795910401037,
    "discount": 21,
    "id": "shopee-22392953851",
    "image": "https://down-br.img.susercontent.com/file/br-11134207-820l7-mscsh2mv1h5237",
@@ -51,10 +52,10 @@
    "rating": 4.9,
    "sales": 5000,
    "shop": "wr comercios",
-   "shopId": "319605040",
-   "addedAt": 1795910401037
+   "shopId": "319605040"
   },
   {
+   "addedAt": 1795910401037,
    "discount": 35,
    "id": "shopee-50469206369",
    "image": "https://down-br.img.susercontent.com/file/sg-11134201-8258e-mu9u9fgfwhl37f",
@@ -68,10 +69,10 @@
    "rating": 5,
    "sales": 8,
    "shop": "Loja de alta qualidade NO16",
-   "shopId": "1245807039",
-   "addedAt": 1795910401037
+   "shopId": "1245807039"
   },
   {
+   "addedAt": 1795910401037,
    "discount": 46,
    "id": "shopee-58219283002",
    "image": "https://down-br.img.susercontent.com/file/br-11134207-820le-mtpm0s47ioldcf",
@@ -85,8 +86,7 @@
    "rating": 5,
    "sales": 389,
    "shop": "M U Decor",
-   "shopId": "824236063",
-   "addedAt": 1795910401037
+   "shopId": "824236063"
   },
   {
    "addedAt": 1795899601026,
@@ -344,48 +344,5 @@
    "shopId": "690466765"
   }
  ],
- "coupons": [
-  {
-   "platform": "shopee",
-   "title": "Todas as lojas",
-   "code": "",
-   "type": "percent",
-   "value": 10,
-   "maxDiscount": 10,
-   "minSpend": 0,
-   "validUntil": "2026-11-28",
-   "selectedOnly": false,
-   "shop": "",
-   "keyword": "",
-   "link": "https://shopee.com.br/m/cupom-de-desconto"
-  },
-  {
-   "platform": "shopee",
-   "title": "Cartinhas de natal",
-   "code": "",
-   "type": "percent",
-   "value": 50,
-   "maxDiscount": 50,
-   "minSpend": 0,
-   "validUntil": "2026-11-28",
-   "selectedOnly": true,
-   "shop": "",
-   "keyword": "",
-   "link": "https://shopee.com.br/m/cupom-de-desconto"
-  },
-  {
-   "platform": "shopee",
-   "title": "Shopee doações",
-   "code": "",
-   "type": "cashback",
-   "value": 50,
-   "maxDiscount": 50,
-   "minSpend": 0,
-   "validUntil": "2026-11-28",
-   "selectedOnly": true,
-   "shop": "",
-   "keyword": "",
-   "link": "https://shopee.com.br/m/cupom-de-desconto"
-  }
- ]
+ "coupons": []
 }
