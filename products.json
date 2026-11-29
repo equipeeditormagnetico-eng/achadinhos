@@ -1,9 +1,10 @@
 {
  "store": "Comprinhas DaBru",
  "groupInviteUrl": "https://chat.whatsapp.com/CBpE5RWCf9c3JlpqDLDjq4",
- "updatedAt": "2026-11-29T12:12:21.456Z",
+ "updatedAt": "2026-11-29T13:20:09.353Z",
  "products": [
   {
+   "addedAt": 1795954341437,
    "discount": 55,
    "id": "shopee-58215540854",
    "image": "https://down-br.img.susercontent.com/file/br-11134207-820lw-ms0dqfdvrqx3f5",
@@ -17,10 +18,10 @@
    "rating": 4.8,
    "sales": 5000,
    "shop": "MUNDIMIX.",
-   "shopId": "1596059671",
-   "addedAt": 1795954341437
+   "shopId": "1596059671"
   },
   {
+   "addedAt": 1795954341437,
    "discount": 61,
    "id": "ml-MLB4002919471",
    "image": "https://http2.mlstatic.com/D_Q_NP_2X_706491-MLB83128725973_032025-AB-capa-protetora-colcho-box-casal-padro-matelado-impermeavel.webp",
@@ -33,10 +34,10 @@
    "price": 29.99,
    "rating": 4.3,
    "sales": 250000,
-   "shop": "",
-   "addedAt": 1795954341437
+   "shop": ""
   },
   {
+   "addedAt": 1795954341437,
    "discount": 38,
    "id": "shopee-22598015905",
    "image": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-m2atpp3eaimu14",
@@ -50,10 +51,10 @@
    "rating": 4.7,
    "sales": 3000,
    "shop": "milene1612",
-   "shopId": "335825049",
-   "addedAt": 1795954341437
+   "shopId": "335825049"
   },
   {
+   "addedAt": 1795954341437,
    "discount": 42,
    "id": "ml-MLB3965059663",
    "image": "https://http2.mlstatic.com/D_Q_NP_2X_833331-MLB91182119648_092025-AB-jogo-de-lencol-400-fios-ponto-palito-cama-queen-3-pcs-saldo.webp",
@@ -66,10 +67,10 @@
    "price": 28.9,
    "rating": 4.7,
    "sales": 250000,
-   "shop": "",
-   "addedAt": 1795954341437
+   "shop": ""
   },
   {
+   "addedAt": 1795954341437,
    "discount": 25,
    "id": "shopee-58212669834",
    "image": "https://down-br.img.susercontent.com/file/br-11134207-820lo-mvynvci5qgox0f",
@@ -83,8 +84,7 @@
    "rating": 4.5,
    "sales": 10000,
    "shop": "Luana Home",
-   "shopId": "776052375",
-   "addedAt": 1795954341437
+   "shopId": "776052375"
   },
   {
    "addedAt": 1795910401037,
@@ -427,5 +427,216 @@
    "shopId": "690466765"
   }
  ],
- "coupons": []
+ "coupons": [
+  {
+   "platform": "ml",
+   "title": "80% OFF",
+   "code": "",
+   "type": "percent",
+   "value": 80,
+   "maxDiscount": 1000,
+   "minSpend": 326,
+   "validUntil": "2026-12-29",
+   "selectedOnly": false,
+   "shop": "Eletrificadores",
+   "keyword": "",
+   "link": "https://www.mercadolivre.com.br/cupons"
+  },
+  {
+   "platform": "ml",
+   "title": "80% OFF",
+   "code": "",
+   "type": "percent",
+   "value": 80,
+   "maxDiscount": 1000,
+   "minSpend": 326,
+   "validUntil": "2026-12-29",
+   "selectedOnly": false,
+   "shop": "Eletrificadores",
+   "keyword": "",
+   "link": "https://www.mercadolivre.com.br/cupons"
+  },
+  {
+   "platform": "ml",
+   "title": "R$200 OFF Móveis pra Casa",
+   "code": "",
+   "type": "fixed",
+   "value": 200,
+   "maxDiscount": 200,
+   "minSpend": 400,
+   "validUntil": "2026-11-29",
+   "selectedOnly": true,
+   "shop": "",
+   "keyword": "Móveis pra Casa",
+   "link": "https://www.mercadolivre.com.br/cupons"
+  },
+  {
+   "platform": "ml",
+   "title": "R$400 OFF em Informática",
+   "code": "",
+   "type": "fixed",
+   "value": 400,
+   "maxDiscount": 400,
+   "minSpend": 3599,
+   "validUntil": "2026-11-29",
+   "selectedOnly": true,
+   "shop": "",
+   "keyword": "Informática",
+   "link": "https://www.mercadolivre.com.br/cupons"
+  },
+  {
+   "platform": "ml",
+   "title": "R$300 OFF em Smartphones",
+   "code": "",
+   "type": "fixed",
+   "value": 300,
+   "maxDiscount": 300,
+   "minSpend": 2000,
+   "validUntil": "2026-11-29",
+   "selectedOnly": true,
+   "shop": "",
+   "keyword": "Smartphones",
+   "link": "https://www.mercadolivre.com.br/cupons"
+  },
+  {
+   "platform": "ml",
+   "title": "R$200 OFF em Informática",
+   "code": "",
+   "type": "fixed",
+   "value": 200,
+   "maxDiscount": 200,
+   "minSpend": 2499,
+   "validUntil": "2026-11-29",
+   "selectedOnly": true,
+   "shop": "",
+   "keyword": "Informática",
+   "link": "https://www.mercadolivre.com.br/cupons"
+  },
+  {
+   "platform": "ml",
+   "title": "15% OFF em Aquáticos",
+   "code": "",
+   "type": "percent",
+   "value": 15,
+   "maxDiscount": 130,
+   "minSpend": 499,
+   "validUntil": "2026-11-30",
+   "selectedOnly": true,
+   "shop": "",
+   "keyword": "Aquáticos",
+   "link": "https://www.mercadolivre.com.br/cupons"
+  },
+  {
+   "platform": "ml",
+   "title": "R$180 OFF",
+   "code": "",
+   "type": "fixed",
+   "value": 180,
+   "maxDiscount": 180,
+   "minSpend": 1300,
+   "validUntil": "2026-12-10",
+   "selectedOnly": false,
+   "shop": "Nb Camarim",
+   "keyword": "",
+   "link": "https://www.mercadolivre.com.br/cupons"
+  },
+  {
+   "platform": "ml",
+   "title": "R$145 OFF Ps5",
+   "code": "",
+   "type": "fixed",
+   "value": 145,
+   "maxDiscount": 145,
+   "minSpend": 3000,
+   "validUntil": "2026-11-29",
+   "selectedOnly": true,
+   "shop": "",
+   "keyword": "Ps5",
+   "link": "https://www.mercadolivre.com.br/cupons"
+  },
+  {
+   "platform": "ml",
+   "title": "R$145 OFF Ps5",
+   "code": "",
+   "type": "fixed",
+   "value": 145,
+   "maxDiscount": 145,
+   "minSpend": 3000,
+   "validUntil": "2026-11-29",
+   "selectedOnly": true,
+   "shop": "",
+   "keyword": "Ps5",
+   "link": "https://www.mercadolivre.com.br/cupons"
+  },
+  {
+   "platform": "ml",
+   "title": "18% OFF",
+   "code": "",
+   "type": "percent",
+   "value": 18,
+   "maxDiscount": 350,
+   "minSpend": 300,
+   "validUntil": "2026-12-19",
+   "selectedOnly": false,
+   "shop": "Izzat_car_imports",
+   "keyword": "",
+   "link": "https://www.mercadolivre.com.br/cupons"
+  },
+  {
+   "platform": "ml",
+   "title": "10% OFF LIMPEZAOFF",
+   "code": "",
+   "type": "percent",
+   "value": 10,
+   "maxDiscount": 200,
+   "minSpend": 1000,
+   "validUntil": "2026-11-29",
+   "selectedOnly": true,
+   "shop": "",
+   "keyword": "LIMPEZAOFF",
+   "link": "https://www.mercadolivre.com.br/cupons"
+  },
+  {
+   "platform": "ml",
+   "title": "R$100 OFF em Smartphones",
+   "code": "",
+   "type": "fixed",
+   "value": 100,
+   "maxDiscount": 100,
+   "minSpend": 600,
+   "validUntil": "2026-11-29",
+   "selectedOnly": true,
+   "shop": "",
+   "keyword": "Smartphones",
+   "link": "https://www.mercadolivre.com.br/cupons"
+  },
+  {
+   "platform": "ml",
+   "title": "R$100 OFF em Smartphones",
+   "code": "",
+   "type": "fixed",
+   "value": 100,
+   "maxDiscount": 100,
+   "minSpend": 600,
+   "validUntil": "2026-11-29",
+   "selectedOnly": true,
+   "shop": "",
+   "keyword": "Smartphones",
+   "link": "https://www.mercadolivre.com.br/cupons"
+  },
+  {
+   "platform": "ml",
+   "title": "R$90 OFF MÓVEIS PARA CASA",
+   "code": "",
+   "type": "fixed",
+   "value": 90,
+   "maxDiscount": 90,
+   "minSpend": 700,
+   "validUntil": "2026-11-29",
+   "selectedOnly": true,
+   "shop": "",
+   "keyword": "MÓVEIS PARA CASA",
+   "link": "https://www.mercadolivre.com.br/cupons"
+  }
+ ]
 }
