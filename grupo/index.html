@@ -4,13 +4,15 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Comprinhas DaBru — Grupo de Achadinhos</title>
-<meta name="description" content="Entre no grupo de achadinhos da Bru: ofertas da Shopee e Mercado Livre todo dia, com preço baixo de verdade.">
+<meta name="description" content="Entre no grupo de achadinhos da Bru: ofertas da Shopee e Mercado Livre todo dia, com mais de 50% de desconto.">
 <meta name="robots" content="noindex">
 
 <!-- ================== CONFIGURAÇÃO (edite só aqui) ================== -->
 <script>
-  var PIXEL_ID   = "4485728834978909";               // ex: 1234567890123456
-  var LINK_GRUPO = "https://chat.whatsapp.com/CBpE5RWCf9c3JlpqDLDjq4";   // link de convite do grupo
+  var PIXEL_ID   = "4485728834978909";
+  var LINK_GRUPO = "https://chat.whatsapp.com/CBpE5RWCf9c3JlpqDLDjq4";
+  var DESCONTO_MINIMO = 50;   // só mostra ofertas com pelo menos esse % OFF
+  var QTD_OFERTAS = 6;        // quantas ofertas aparecem abaixo do botão
 </script>
 <!-- ================================================================= -->
 
@@ -27,70 +29,134 @@ fbq('track', 'PageView');
 
 <style>
   *{box-sizing:border-box;margin:0;padding:0}
-  body{
-    font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
-    background:linear-gradient(180deg,#fff6f0 0%,#ffe6d6 100%);
-    color:#3a2a22;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;
-  }
-  .card{
-    background:#fff;max-width:420px;width:100%;border-radius:28px;padding:36px 28px 28px;
-    text-align:center;box-shadow:0 12px 40px rgba(255,90,31,.15);
-  }
-  .avatar{
-    width:112px;height:112px;border-radius:50%;margin:0 auto 16px;
-    background:#ffe0cc center/cover no-repeat;border:4px solid #fff;
-    box-shadow:0 0 0 4px #ff7a3d;display:flex;align-items:center;justify-content:center;font-size:48px;
-  }
-  h1{font-size:26px;line-height:1.2;margin-bottom:6px}
-  h1 span{color:#f2541b}
-  .sub{font-size:16px;color:#7a6458;margin-bottom:22px}
-  ul{list-style:none;text-align:left;margin:0 auto 26px;max-width:320px}
-  li{font-size:15px;padding:8px 0;border-bottom:1px dashed #f7d9c8}
-  li:last-child{border:0}
-  .btn{
-    display:flex;align-items:center;justify-content:center;gap:10px;width:100%;
-    background:#25d366;color:#fff;font-size:18px;font-weight:700;text-decoration:none;
-    padding:18px;border-radius:999px;border:0;cursor:pointer;
-    box-shadow:0 8px 20px rgba(37,211,102,.35);animation:pulse 2s infinite;
-  }
-  .btn svg{width:24px;height:24px;fill:#fff}
-  @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.03)}}
-  .note{font-size:13px;color:#a08d82;margin-top:14px}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#3a2a22;
+    background:linear-gradient(180deg,#c4161f 0%,#9e0e1b 340px,#fff6f0 340px,#ffe6d6 100%);min-height:100vh}
+  .wrap{max-width:440px;margin:0 auto;padding:22px 18px 110px}
+
+  /* ---------- TOPO: botão logo de cara ---------- */
+  .hero{text-align:center;color:#fff}
+  .marca{display:inline-flex;align-items:center;gap:8px;background:#fff;color:#c4161f;font-weight:800;
+    font-size:15px;padding:7px 16px;border-radius:999px;box-shadow:0 3px 0 #f4c542}
+  .marca b{color:#1f7a3a}
+  .hero h1{font-size:27px;line-height:1.15;margin:14px 0 4px;font-weight:900}
+  .hero h1 span{color:#ffd84d}
+  .hero .sub{font-size:15px;opacity:.95;margin-bottom:16px}
+
+  .btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;
+    background:#25d366;color:#fff;font-size:20px;font-weight:800;text-decoration:none;
+    padding:19px 14px;border-radius:999px;border:0;cursor:pointer;
+    box-shadow:0 7px 0 #128c3e,0 12px 28px rgba(0,0,0,.25);animation:pulse 1.8s infinite}
+  .btn svg{width:26px;height:26px;fill:#fff;flex:none}
+  @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.035)}}
+  .note{font-size:13px;margin-top:12px;color:#fff;opacity:.9}
+  .note b{color:#ffd84d}
+
+  /* ---------- PROVA: ofertas reais ---------- */
+  .prova{background:#fff;border-radius:22px;padding:16px 14px 14px;margin-top:22px;
+    box-shadow:0 10px 30px rgba(158,14,27,.18)}
+  .prova h2{font-size:17px;text-align:center;margin-bottom:12px}
+  .prova h2 span{color:#c4161f}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .of{position:relative;border:2px solid #f4c542;border-radius:14px;overflow:hidden;background:#fff;cursor:pointer}
+  .of img{width:100%;aspect-ratio:1;object-fit:cover;display:block;background:#f6eee8}
+  .of .tag{position:absolute;top:6px;left:6px;background:#1f9d44;color:#fff;font-weight:900;font-size:15px;
+    padding:3px 8px;border-radius:8px;border:2px solid #fff}
+  .of .pr{padding:6px 6px 8px;text-align:center;line-height:1.1}
+  .of .de{font-size:12px;color:#9a8a80;text-decoration:line-through}
+  .of .por{font-size:17px;font-weight:900;color:#c4161f}
+  .mais{text-align:center;font-size:13px;color:#7a6458;margin-top:10px}
+
+  /* ---------- INFORMAÇÕES ---------- */
+  .info{background:#fff;border-radius:22px;padding:16px 18px;margin-top:16px}
+  .info li{list-style:none;font-size:15px;padding:9px 0;border-bottom:1px dashed #f7d9c8}
+  .info li:last-child{border:0}
+  .btn.sec{margin-top:16px;animation:none;font-size:18px}
+
+  /* ---------- ajuda + botão fixo ---------- */
+  .ajuda{margin-top:14px;background:#fff6f0;border:2px dashed #ff7a3d;border-radius:16px;padding:12px;
+    font-size:14px;color:#3a2a22;text-align:center}
+  .ajuda p{margin-top:8px;font-size:13px}
+  .btn2{display:block;margin-top:10px;background:#f2541b;color:#fff;font-weight:700;text-decoration:none;padding:12px;border-radius:999px}
+  .fixo{position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));
+    background:rgba(255,246,240,.96);box-shadow:0 -4px 18px rgba(0,0,0,.12);transform:translateY(120%);transition:transform .25s}
+  .fixo.on{transform:none}
+  .fixo .btn{max-width:440px;margin:0 auto;font-size:18px;padding:15px;animation:none}
 </style>
 </head>
 <body>
-  <main class="card">
-    <!-- Troque o emoji pela foto/avatar: style="background-image:url('avatar-bru.png')" e apague o 🛍️ -->
-    <div class="avatar">🛍️</div>
-    <h1>Comprinhas <span>DaBru</span></h1>
-    <p class="sub">O grupo de achadinhos que eu mesma uso 💗</p>
+  <div class="wrap">
 
-    <ul>
-      <li>🔥 Ofertas da Shopee e Mercado Livre todo dia</li>
-      <li>💸 Só preço baixo de verdade, testado por mim</li>
-      <li>🎟️ Cupons e promoções relâmpago primeiro</li>
-      <li>🔕 Grupo só de ofertas, sem conversa</li>
-    </ul>
+    <!-- TOPO -->
+    <section class="hero">
+      <div class="marca">🎄 Comprinhas <b>DaBru</b></div>
+      <h1>Achadinhos de Natal com <span>até 70% OFF</span></h1>
+      <p class="sub">Grupo grátis no WhatsApp com ofertas todo dia 🎁</p>
 
-    <a id="entrar" class="btn" href="https://chat.whatsapp.com/CBpE5RWCf9c3JlpqDLDjq4">
-      <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>
-      Entrar no grupo grátis
-    </a>
-    <p class="note">Toque no botão e depois em <b>"Entrar na conversa"</b> no WhatsApp</p>
+      <a id="entrar" class="btn js-entrar" href="https://chat.whatsapp.com/CBpE5RWCf9c3JlpqDLDjq4">
+        <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>
+        Entrar no grupo grátis
+      </a>
+      <p class="note">Toque e depois em <b>"Entrar na conversa"</b> no WhatsApp</p>
 
-    <div id="ajuda" class="ajuda" hidden>
-      <b>O WhatsApp não abriu?</b>
-      <a id="alt" class="btn2" href="https://chat.whatsapp.com/CBpE5RWCf9c3JlpqDLDjq4">Toque aqui para abrir o grupo</a>
-      <p id="dica-inapp">Se ainda não abrir: toque nos <b>3 pontinhos (⋮ ou …)</b> lá em cima e escolha <b>"Abrir no navegador"</b>.</p>
-    </div>
-  </main>
+      <div id="ajuda" class="ajuda" hidden>
+        <b>O WhatsApp não abriu?</b>
+        <a id="alt" class="btn2" href="https://chat.whatsapp.com/CBpE5RWCf9c3JlpqDLDjq4">Toque aqui para abrir o grupo</a>
+        <p id="dica-inapp">Se ainda não abrir: toque nos <b>3 pontinhos (⋮ ou …)</b> lá em cima e escolha <b>"Abrir no navegador"</b>.</p>
+      </div>
+    </section>
 
-<style>
-  .ajuda{margin-top:18px;background:#fff6f0;border:2px dashed #ff7a3d;border-radius:18px;padding:14px;font-size:14px;color:#3a2a22}
-  .ajuda p{margin-top:8px;font-size:13px}
-  .btn2{display:block;margin-top:10px;background:#f2541b;color:#fff;font-weight:700;text-decoration:none;padding:12px;border-radius:999px}
-</style>
+    <!-- PROVA: ofertas reais com desconto -->
+    <section class="prova">
+      <h2>🔥 Ofertas que já mandei no grupo <span>— mais de 50% OFF</span></h2>
+      <div id="grid" class="grid"></div>
+      <p class="mais">E todo dia tem mais. Entre pra não perder 👆</p>
+    </section>
+
+    <!-- INFORMAÇÕES -->
+    <section class="info">
+      <ul>
+        <li>🔥 Ofertas da Shopee e Mercado Livre todo dia</li>
+        <li>💸 Só preço baixo de verdade, testado por mim</li>
+        <li>🎟️ Cupons e promoções relâmpago primeiro</li>
+        <li>🔕 Grupo só de ofertas, sem conversa</li>
+      </ul>
+      <a class="btn sec js-entrar" href="https://chat.whatsapp.com/CBpE5RWCf9c3JlpqDLDjq4">Quero entrar no grupo 💗</a>
+    </section>
+  </div>
+
+  <!-- botão fixo quando o principal sai da tela -->
+  <div id="fixo" class="fixo">
+    <a class="btn js-entrar" href="https://chat.whatsapp.com/CBpE5RWCf9c3JlpqDLDjq4">Entrar no grupo grátis</a>
+  </div>
+
 <script>
+  /* ---------- ofertas (vem da vitrine; se falhar usa estas) ---------- */
+  var RESERVA = [
+    {name:'Guirlanda de Natal + Fio de Fada', image:'https://down-br.img.susercontent.com/file/sg-11134201-825a0-mvxxvlhg1dsa67', oldPrice:60, price:22.99, discount:69},
+    {name:'Kit 100 Bolas de Natal + Estrela', image:'https://down-br.img.susercontent.com/file/sg-11134201-82584-mu0wlh0ytywz41', oldPrice:149.9, price:64.9, discount:57},
+    {name:'Kit 10 Panos de Microfibra', image:'https://down-br.img.susercontent.com/file/br-11134207-820l7-mpjgrgs0tyio8f', oldPrice:89.9, price:26.98, discount:70},
+    {name:'Guardanapos de Natal em Tecido', image:'https://down-br.img.susercontent.com/file/br-11134207-820mg-mutjv825zldv18', oldPrice:52.9, price:24.87, discount:53}
+  ];
+  function brl(v){ return 'R$ ' + Number(v).toFixed(2).replace('.', ','); }
+  function desenhar(lista){
+    var g = document.getElementById('grid'); g.innerHTML = '';
+    lista.forEach(function(p){
+      var d = document.createElement('div'); d.className = 'of js-entrar';
+      d.innerHTML = '<img loading="lazy" alt="" src="' + p.image + '">' +
+        '<span class="tag">-' + Math.round(p.discount) + '%</span>' +
+        '<div class="pr"><div class="de">' + brl(p.oldPrice) + '</div><div class="por">' + brl(p.price) + '</div></div>';
+      d.addEventListener('click', abrirGrupo);
+      g.appendChild(d);
+    });
+  }
+  desenhar(RESERVA);
+  fetch('/products.json', {cache:'no-store'}).then(function(r){ return r.json(); }).then(function(d){
+    var ps = (d.products || d || []).filter(function(p){ return p.image && p.oldPrice && p.price && p.discount >= DESCONTO_MINIMO; });
+    ps.sort(function(a,b){ return b.discount - a.discount; });
+    if (ps.length >= 2) desenhar(ps.slice(0, QTD_OFERTAS));
+  }).catch(function(){});
+
+  /* ---------- abrir o grupo (Pixel Lead + app do WhatsApp) ---------- */
   var CODE = LINK_GRUPO.split('/').pop();
   var ua = navigator.userAgent || '';
   var inApp = /FBAN|FBAV|FB_IAB|Instagram|Messenger/i.test(ua);
@@ -102,26 +168,32 @@ fbq('track', 'PageView');
   }
 
   function abrirGrupo(e){
-    e.preventDefault();
+    if (e) e.preventDefault();
     lead();
-    // 1) tenta abrir direto o app do WhatsApp (funciona melhor dentro do Facebook/Instagram)
     var deep = 'whatsapp://chat?code=' + CODE;
     if (/Android/i.test(ua)) {
       deep = 'intent://chat/?code=' + CODE + '#Intent;scheme=whatsapp;S.browser_fallback_url=' + encodeURIComponent(LINK_GRUPO) + ';end';
     }
     setTimeout(function(){ window.location.href = deep; }, 250);
-    // 2) se continuar na página, cai para o link normal e mostra a ajuda
     setTimeout(function(){
       if (!document.hidden) {
         document.getElementById('ajuda').hidden = false;
         if (!inApp) document.getElementById('dica-inapp').hidden = true;
+        window.scrollTo({top:0, behavior:'smooth'});
         window.location.href = LINK_GRUPO;
       }
     }, 1800);
   }
 
-  document.getElementById('entrar').addEventListener('click', abrirGrupo);
+  document.querySelectorAll('a.js-entrar').forEach(function(a){ a.addEventListener('click', abrirGrupo); });
   document.getElementById('alt').addEventListener('click', function(){ lead(); });
+
+  /* ---------- botão fixo aparece quando o principal some ---------- */
+  var fixo = document.getElementById('fixo');
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function(en){ fixo.classList.toggle('on', !en[0].isIntersecting); })
+      .observe(document.getElementById('entrar'));
+  }
 </script>
 <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=4485728834978909&ev=PageView&noscript=1"/></noscript>
 </body>
