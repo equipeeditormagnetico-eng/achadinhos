@@ -107,7 +107,7 @@ fbq('track', 'PageView');
     // 1) tenta abrir direto o app do WhatsApp (funciona melhor dentro do Facebook/Instagram)
     var deep = 'whatsapp://chat?code=' + CODE;
     if (/Android/i.test(ua)) {
-      deep = 'intent://chat/?code=' + CODE + '#Intent;scheme=whatsapp;package=com.whatsapp;S.browser_fallback_url=' + encodeURIComponent(LINK_GRUPO) + ';end';
+      deep = 'intent://chat/?code=' + CODE + '#Intent;scheme=whatsapp;S.browser_fallback_url=' + encodeURIComponent(LINK_GRUPO) + ';end';
     }
     setTimeout(function(){ window.location.href = deep; }, 250);
     // 2) se continuar na página, cai para o link normal e mostra a ajuda
