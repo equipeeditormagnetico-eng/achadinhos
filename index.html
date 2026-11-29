@@ -189,7 +189,7 @@
   <div class="meta" id="meta">Carregando achadinhos…</div>
   <section class="grid" id="grid"></section>
 
-  <section id="cupons" hidden>
+  <section id="cupons">
     <div class="sec-t"><h3>🎟️ Cupons ativos</h3><small class="meta" id="cpMeta"></small></div>
     <div class="coupons" id="coupons"></div>
   </section>
@@ -262,8 +262,9 @@ function cLabel(c) {
 function cSub(c) {
   const parts = [];
   if (c.minSpend > 0) parts.push(`acima de ${brl(c.minSpend)}`);
-  if (c.maxDiscount > 0 && c.type !== 'fixed') parts.push(`até ${brl(c.maxDiscount)}`);
+  if (c.maxDiscount > 0 && c.maxDiscount < 1000 && c.type !== 'fixed') parts.push(`até ${brl(c.maxDiscount)}`);
   if (c.selectedOnly) parts.push('produtos selecionados');
+  else if (c.shop) parts.push('loja ' + c.shop);
   return parts.join(' · ') || 'em todo o site';
 }
 
@@ -299,12 +300,17 @@ function render() {
 }
 
 function renderCoupons() {
-  if (!coupons.length) return;
-  $('cupons').hidden = false;
+  if (!coupons.length) {
+    $('cpMeta').textContent = '';
+    const wa = $('wa').hidden ? '' : `<a class="get" href="${esc($('wa').href)}" target="_blank" rel="noopener">Entrar no grupo →</a>`;
+    $('coupons').innerHTML = `<div class="cp"><div class="l">🎟️</div><div class="rr"><b>Nenhum cupom ativo agora</b>
+      <small>Assim que sair cupom novo na Shopee, ele aparece aqui e no grupo.</small>${wa}</div></div>`;
+    return;
+  }
   $('cpMeta').textContent = `${coupons.length} ativo(s)`;
   $('coupons').innerHTML = coupons.map((c) => `<div class="cp"><div class="l ${c.type === 'cashback' || c.type === 'shipping' ? 'green' : ''}">${esc(cLabel(c))}</div>
-    <div class="rr"><b>${esc(c.title || cLabel(c))}</b><small>${esc(cSub(c))}</small>
-    ${c.code ? `<span class="get">Código: <span class="code">${esc(c.code)}</span></span>` : c.link ? `<a class="get" href="${esc(safe(c.link))}" target="_blank" rel="noopener sponsored">Pegar cupom →</a>` : ''}</div></div>`).join('');
+    <div class="rr"><b>${c.platform === 'ml' ? '💛 ' : '🧡 '}${esc(c.title || cLabel(c))}</b><small>${esc(cSub(c))}</small>
+    ${c.code ? `<span class="get">Código: <span class="code">${esc(c.code)}</span></span>` : c.link ? `<a class="get" href="${esc(safe(c.link))}" target="_blank" rel="noopener sponsored">${c.platform === 'ml' ? 'Ativar no Mercado Livre →' : 'Pegar cupom →'}</a>` : ''}</div></div>`).join('');
   const score = (c) => (c.type === 'fixed' ? c.value : c.type === 'percent' ? c.value / 2 : 0);
   const top = [...coupons].sort((a, b) => score(b) - score(a))[0];
   $('bPill').textContent = '🎟️ CUPOM DO DIA';
@@ -384,7 +390,7 @@ $('q').addEventListener('input', render);
 
 window.addEventListener('scroll', () => {
   const cp = $('cupons');
-  const inCp = !cp.hidden && cp.getBoundingClientRect().top < window.innerHeight * 0.5;
+  const inCp = cp.getBoundingClientRect().top < window.innerHeight * 0.6;
   $('navHome').classList.toggle('on', !inCp);
   $('navCp').classList.toggle('on', inCp);
 }, { passive: true });
