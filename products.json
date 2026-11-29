@@ -1,9 +1,93 @@
 {
  "store": "Comprinhas DaBru",
  "groupInviteUrl": "https://chat.whatsapp.com/CBpE5RWCf9c3JlpqDLDjq4",
- "updatedAt": "2026-11-29T15:00:01.683Z",
+ "updatedAt": "2026-11-29T18:00:01.738Z",
  "products": [
   {
+   "discount": 7,
+   "id": "shopee-41634682540",
+   "image": "https://down-br.img.susercontent.com/file/br-11134207-820lj-mvgmc0dzq7lv28",
+   "itemId": "41634682540",
+   "link": "https://s.shopee.com.br/6fjDWpunbv",
+   "name": "Kit 5 Ursinho Pelúcia Pendente De Natal Enfeite Para Árvore Decoração Natalina",
+   "oldPrice": 78.9,
+   "platform": "shopee",
+   "pooledAt": 1795889037940,
+   "price": 72.99,
+   "rating": 4.8,
+   "sales": 2000,
+   "shop": "D2MIX",
+   "shopId": "1614832008",
+   "addedAt": 1795975201706
+  },
+  {
+   "discount": 59,
+   "id": "ml-MLB65809369",
+   "image": "https://http2.mlstatic.com/D_Q_NP_2X_742363-MLA107446999395_022026-AB.webp",
+   "itemId": "MLB65809369",
+   "link": "https://meli.la/16FT3j1",
+   "name": "Kit Cobre Leito Colcha Casal 3 Peças Boutis Lisas Dupla Face Porta Travesseiro Aba Americana Oslo Fendi",
+   "oldPrice": 187.9,
+   "platform": "ml",
+   "pooledAt": 1795925290863,
+   "price": 75.89,
+   "rating": 4.8,
+   "sales": 1000,
+   "shop": "",
+   "addedAt": 1795975201706
+  },
+  {
+   "discount": 36,
+   "id": "shopee-22798848377",
+   "image": "https://down-br.img.susercontent.com/file/br-11134201-820lc-muqn9jconlds19",
+   "itemId": "22798848377",
+   "link": "https://s.shopee.com.br/7KyuK3sGG7",
+   "name": "Caneca De Porcelana 300ML Xícara Personalizada de Natal Designer Papai Noel",
+   "oldPrice": 49.9,
+   "platform": "shopee",
+   "pooledAt": 1795889037940,
+   "price": 45,
+   "rating": 4.9,
+   "sales": 184,
+   "shop": "BrinquedosS.A",
+   "shopId": "466239341",
+   "addedAt": 1795975201706
+  },
+  {
+   "discount": 60,
+   "id": "ml-MLB25295297",
+   "image": "https://http2.mlstatic.com/D_Q_NP_2X_938885-MLA117943518284_102026-AB.webp",
+   "itemId": "MLB25295297",
+   "link": "https://meli.la/1FjRZAF",
+   "name": "Mini Mixer Elétrico Portátil Misturador De Bebidas Café Leite Cappuccino Whey Protein Shake Ovos Espumador Batedor Fouet Inox Compacto Cozinha Drinks Mackie Ferramentas",
+   "oldPrice": 44.9,
+   "platform": "ml",
+   "pooledAt": 1795925484076,
+   "price": 17.91,
+   "rating": 4.6,
+   "sales": 10000,
+   "shop": "",
+   "addedAt": 1795975201706
+  },
+  {
+   "discount": 10,
+   "id": "shopee-43209185111",
+   "image": "https://down-br.img.susercontent.com/file/cn-11134207-7ras8-mcee8odz4hik74",
+   "itemId": "43209185111",
+   "link": "https://s.shopee.com.br/AUvwhmCKh8",
+   "name": "2025 Pijamas De Natal Família Combinando Manga Longa Topo + Calças Conjuntos Algodão Estrela Roupas Feliz Árvore Impress",
+   "oldPrice": 34,
+   "platform": "shopee",
+   "pooledAt": 1795922156304,
+   "price": 30.6,
+   "rating": 4.9,
+   "sales": 1000,
+   "shop": "1078080155.br",
+   "shopId": "1540041118",
+   "addedAt": 1795975201706
+  },
+  {
+   "addedAt": 1795964401651,
    "discount": 66,
    "id": "ml-MLB79031442",
    "image": "https://http2.mlstatic.com/D_Q_NP_2X_608520-MLA115825000962_092026-AB.webp",
@@ -16,10 +100,10 @@
    "price": 26.09,
    "rating": 4.8,
    "sales": 10000,
-   "shop": "",
-   "addedAt": 1795964401651
+   "shop": ""
   },
   {
+   "addedAt": 1795964401651,
    "discount": 27,
    "id": "shopee-23992657339",
    "image": "https://down-br.img.susercontent.com/file/br-11134207-820lx-mtdwqdjsp69sf3",
@@ -33,10 +117,10 @@
    "rating": 4.9,
    "sales": 4000,
    "shop": "Joslaine- atelie",
-   "shopId": "389375599",
-   "addedAt": 1795964401651
+   "shopId": "389375599"
   },
   {
+   "addedAt": 1795964401651,
    "discount": 41,
    "id": "ml-MLB78874863",
    "image": "https://http2.mlstatic.com/D_Q_NP_2X_964568-MLA115683908212_092026-AB.webp",
@@ -49,10 +133,10 @@
    "price": 69.9,
    "rating": 4.8,
    "sales": 10000,
-   "shop": "",
-   "addedAt": 1795964401651
+   "shop": ""
   },
   {
+   "addedAt": 1795964401651,
    "discount": 46,
    "id": "shopee-28716027955",
    "image": "https://down-br.img.susercontent.com/file/sg-11134201-7reom-m1viyb8tg3es8d",
@@ -66,10 +150,10 @@
    "rating": 5,
    "sales": 393,
    "shop": "Crianças sortudas.br",
-   "shopId": "983645094",
-   "addedAt": 1795964401651
+   "shopId": "983645094"
   },
   {
+   "addedAt": 1795964401651,
    "discount": 51,
    "id": "ml-MLB27146487",
    "image": "https://http2.mlstatic.com/D_Q_NP_2X_748154-MLA114700023633_072026-AB.webp",
@@ -82,8 +166,7 @@
    "price": 28.9,
    "rating": 4.8,
    "sales": 50000,
-   "shop": "",
-   "addedAt": 1795964401651
+   "shop": ""
   },
   {
    "addedAt": 1795954341437,
