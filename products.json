@@ -1,9 +1,93 @@
 {
  "store": "Comprinhas DaBru",
  "groupInviteUrl": "https://chat.whatsapp.com/CBpE5RWCf9c3JlpqDLDjq4",
- "updatedAt": "2026-11-30T00:00:01.726Z",
+ "updatedAt": "2026-11-30T11:14:58.784Z",
  "products": [
   {
+   "discount": 0,
+   "id": "ml-MLB53551179",
+   "image": "https://http2.mlstatic.com/D_Q_NP_2X_650319-MLA89635282113_082025-AB.webp",
+   "itemId": "MLB53551179",
+   "link": "https://meli.la/2YMHEXA",
+   "name": "Galheteiro Spray Tempero Azeite Vinagre Borrifador",
+   "oldPrice": 0,
+   "platform": "ml",
+   "pooledAt": 1795925473138,
+   "price": 19,
+   "rating": 4.5,
+   "sales": 100,
+   "shop": "",
+   "addedAt": 1796037297772
+  },
+  {
+   "discount": 4,
+   "id": "shopee-55215678831",
+   "image": "https://down-br.img.susercontent.com/file/br-11134207-820mg-mto4fe7ggm4j99",
+   "itemId": "55215678831",
+   "link": "https://s.shopee.com.br/5qA6XIxyIq",
+   "name": "Jogo 6 Xícaras de Café 90ml de Cristal Graffiato com Borda Dourada e Suporte",
+   "oldPrice": 99.99,
+   "platform": "shopee",
+   "pooledAt": 1795889037940,
+   "price": 96,
+   "rating": 5,
+   "sales": 203,
+   "shop": "Home Landia",
+   "shopId": "647057967",
+   "addedAt": 1796037297772
+  },
+  {
+   "discount": 0,
+   "id": "ml-MLB79376975",
+   "image": "https://http2.mlstatic.com/D_Q_NP_2X_943469-MLA116218690044_092026-AB.webp",
+   "itemId": "MLB79376975",
+   "link": "https://meli.la/1SpmFge",
+   "name": "Manta Para Sofá Grande 2,40x1,80 Capa Decorativa",
+   "oldPrice": 0,
+   "platform": "ml",
+   "pooledAt": 1795925325281,
+   "price": 39.98,
+   "rating": 4.6,
+   "sales": 1000,
+   "shop": "",
+   "addedAt": 1796037297772
+  },
+  {
+   "discount": 0,
+   "id": "shopee-46219244453",
+   "image": "https://down-br.img.susercontent.com/file/br-11134201-820lf-mualkhulq0w004",
+   "itemId": "46219244453",
+   "link": "https://s.shopee.com.br/3qP29d5aMG",
+   "name": "Guirlanda Decoração de Natal MDF Mini Jesus Efeito 3D Enfeite de Natal Plaquinha Decorativa Natalina Pendurar Porta m",
+   "oldPrice": 0,
+   "platform": "shopee",
+   "pooledAt": 1795889037940,
+   "price": 32.98,
+   "rating": 4.8,
+   "sales": 1000,
+   "shop": "mundo3dloja",
+   "shopId": "400322358",
+   "addedAt": 1796037297772
+  },
+  {
+   "discount": 5,
+   "id": "shopee-58220674949",
+   "image": "https://down-br.img.susercontent.com/file/br-11134207-820la-mue774twobgg7d",
+   "itemId": "58220674949",
+   "link": "https://s.shopee.com.br/9KjyhjkeCh",
+   "name": "Caneca de Natal Vermelha Decorada com Casinha de Gengibre e Árvore Natalina",
+   "oldPrice": 36.9,
+   "platform": "shopee",
+   "pooledAt": 1795889037941,
+   "price": 35.05,
+   "rating": 4.5,
+   "sales": 618,
+   "shop": "Três Lunas Studio",
+   "shopId": "1561437622",
+   "addedAt": 1796037297772
+  },
+  {
+   "addedAt": 1795996801700,
    "discount": 0,
    "id": "shopee-23697969853",
    "image": "https://down-br.img.susercontent.com/file/br-11134207-820lp-mtx6bvg5kydeba",
@@ -17,10 +101,10 @@
    "rating": 4.7,
    "sales": 10000,
    "shop": "UTILEIRA",
-   "shopId": "275804987",
-   "addedAt": 1795996801700
+   "shopId": "275804987"
   },
   {
+   "addedAt": 1795996801700,
    "discount": 21,
    "id": "ml-MLBU5138991575",
    "image": "https://http2.mlstatic.com/D_Q_NP_2X_634470-MLB117523156411_092026-AB.webp",
@@ -33,10 +117,10 @@
    "price": 313.4,
    "rating": 4.8,
    "sales": 1000,
-   "shop": "",
-   "addedAt": 1795996801700
+   "shop": ""
   },
   {
+   "addedAt": 1795996801700,
    "discount": 0,
    "id": "shopee-23799122226",
    "image": "https://down-br.img.susercontent.com/file/br-11134207-81z1k-mgx27l5ig1z4f7",
@@ -50,10 +134,10 @@
    "rating": 4.9,
    "sales": 701,
    "shop": "RIBEIRO ENXOVAIS",
-   "shopId": "609740902",
-   "addedAt": 1795996801700
+   "shopId": "609740902"
   },
   {
+   "addedAt": 1795996801700,
    "discount": 33,
    "id": "ml-MLB58338160",
    "image": "https://http2.mlstatic.com/D_Q_NP_2X_987345-MLA117703667155_092026-AB.webp",
@@ -66,10 +150,10 @@
    "price": 14.9,
    "rating": 4.6,
    "sales": 1000,
-   "shop": "",
-   "addedAt": 1795996801700
+   "shop": ""
   },
   {
+   "addedAt": 1795996801700,
    "discount": 5,
    "id": "shopee-22799682291",
    "image": "https://down-br.img.susercontent.com/file/br-11134201-820lq-mt5wolmwg4qt51",
@@ -83,8 +167,7 @@
    "rating": 4.9,
    "sales": 431,
    "shop": "Belladecor3D_",
-   "shopId": "1842469066",
-   "addedAt": 1795996801700
+   "shopId": "1842469066"
   },
   {
    "addedAt": 1795986001715,
@@ -759,34 +842,6 @@
  ],
  "coupons": [
   {
-   "platform": "shopee",
-   "title": "Todas as lojas",
-   "code": "",
-   "type": "fixed",
-   "value": 15,
-   "maxDiscount": 0,
-   "minSpend": 149,
-   "validUntil": "2026-11-29",
-   "selectedOnly": false,
-   "shop": "",
-   "keyword": "",
-   "link": "https://shopee.com.br/m/cupom-de-desconto"
-  },
-  {
-   "platform": "ml",
-   "title": "R$400 OFF em Informática",
-   "code": "",
-   "type": "fixed",
-   "value": 400,
-   "maxDiscount": 400,
-   "minSpend": 3599,
-   "validUntil": "2026-11-29",
-   "selectedOnly": true,
-   "shop": "",
-   "keyword": "Informática",
-   "link": "https://www.mercadolivre.com.br/cupons"
-  },
-  {
    "platform": "ml",
    "title": "R$150 OFF",
    "code": "",
@@ -802,34 +857,6 @@
   },
   {
    "platform": "ml",
-   "title": "R$300 OFF em Smartphones",
-   "code": "",
-   "type": "fixed",
-   "value": 300,
-   "maxDiscount": 300,
-   "minSpend": 2000,
-   "validUntil": "2026-11-29",
-   "selectedOnly": true,
-   "shop": "",
-   "keyword": "Smartphones",
-   "link": "https://www.mercadolivre.com.br/cupons"
-  },
-  {
-   "platform": "ml",
-   "title": "R$200 OFF em Informática",
-   "code": "",
-   "type": "fixed",
-   "value": 200,
-   "maxDiscount": 200,
-   "minSpend": 2499,
-   "validUntil": "2026-11-29",
-   "selectedOnly": true,
-   "shop": "",
-   "keyword": "Informática",
-   "link": "https://www.mercadolivre.com.br/cupons"
-  },
-  {
-   "platform": "ml",
    "title": "R$200 OFF em Informática",
    "code": "",
    "type": "fixed",
@@ -837,20 +864,6 @@
    "maxDiscount": 200,
    "minSpend": 2999,
    "validUntil": "2026-11-30",
-   "selectedOnly": true,
-   "shop": "",
-   "keyword": "Informática",
-   "link": "https://www.mercadolivre.com.br/cupons"
-  },
-  {
-   "platform": "ml",
-   "title": "R$200 OFF em Informática",
-   "code": "",
-   "type": "fixed",
-   "value": 200,
-   "maxDiscount": 200,
-   "minSpend": 2699,
-   "validUntil": "2026-11-29",
    "selectedOnly": true,
    "shop": "",
    "keyword": "Informática",
@@ -938,34 +951,6 @@
    "selectedOnly": true,
    "shop": "",
    "keyword": "Esportes Indoor",
-   "link": "https://www.mercadolivre.com.br/cupons"
-  },
-  {
-   "platform": "ml",
-   "title": "R$100 OFF BLACK MONTADORAS",
-   "code": "",
-   "type": "fixed",
-   "value": 100,
-   "maxDiscount": 100,
-   "minSpend": 1300,
-   "validUntil": "2026-11-29",
-   "selectedOnly": true,
-   "shop": "",
-   "keyword": "BLACK MONTADORAS",
-   "link": "https://www.mercadolivre.com.br/cupons"
-  },
-  {
-   "platform": "ml",
-   "title": "R$100 OFF em Smartphones",
-   "code": "",
-   "type": "fixed",
-   "value": 100,
-   "maxDiscount": 100,
-   "minSpend": 600,
-   "validUntil": "2026-11-29",
-   "selectedOnly": true,
-   "shop": "",
-   "keyword": "Smartphones",
    "link": "https://www.mercadolivre.com.br/cupons"
   },
   {
