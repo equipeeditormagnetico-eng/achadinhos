@@ -1,9 +1,10 @@
 {
  "store": "Comprinhas DaBru",
  "groupInviteUrl": "https://chat.whatsapp.com/CBpE5RWCf9c3JlpqDLDjq4",
- "updatedAt": "2026-11-30T21:00:01.204Z",
+ "updatedAt": "2026-11-30T22:20:08.269Z",
  "products": [
   {
+   "addedAt": 1796072401172,
    "discount": 22,
    "id": "ml-MLBU5880295693",
    "image": "https://http2.mlstatic.com/D_Q_NP_2X_761732-MLB119919355954_112026-AB.webp",
@@ -16,10 +17,10 @@
    "price": 30.99,
    "rating": 0,
    "sales": 10000,
-   "shop": "",
-   "addedAt": 1796072401172
+   "shop": ""
   },
   {
+   "addedAt": 1796072401172,
    "discount": 20,
    "id": "shopee-58219791147",
    "image": "https://down-br.img.susercontent.com/file/br-11134201-820mc-mtyebue6t05f95",
@@ -33,10 +34,10 @@
    "rating": 5,
    "sales": 629,
    "shop": "Universo_dos_Personalizados",
-   "shopId": "478424520",
-   "addedAt": 1796072401172
+   "shopId": "478424520"
   },
   {
+   "addedAt": 1796072401172,
    "discount": 25,
    "id": "ml-MLB79971653",
    "image": "https://http2.mlstatic.com/D_Q_NP_2X_736771-MLA117599831710_102026-AB.webp",
@@ -49,10 +50,10 @@
    "price": 22.4,
    "rating": 4.9,
    "sales": 1000,
-   "shop": "",
-   "addedAt": 1796072401172
+   "shop": ""
   },
   {
+   "addedAt": 1796072401172,
    "discount": 10,
    "id": "shopee-58266630307",
    "image": "https://down-br.img.susercontent.com/file/br-11134207-820lw-msaiwtymubk735",
@@ -66,10 +67,10 @@
    "rating": 4.9,
    "sales": 151,
    "shop": "JG ECOM",
-   "shopId": "421503995",
-   "addedAt": 1796072401172
+   "shopId": "421503995"
   },
   {
+   "addedAt": 1796072401172,
    "discount": 5,
    "id": "ml-MLB68053278",
    "image": "https://http2.mlstatic.com/D_Q_NP_2X_694961-MLA109600192280_042026-AB.webp",
@@ -82,8 +83,7 @@
    "price": 74.95,
    "rating": 4.5,
    "sales": 5000,
-   "shop": "",
-   "addedAt": 1796072401172
+   "shop": ""
   },
   {
    "addedAt": 1796061601119,
@@ -1118,34 +1118,6 @@
   },
   {
    "platform": "ml",
-   "title": "40% OFF",
-   "code": "",
-   "type": "percent",
-   "value": 40,
-   "maxDiscount": 2000,
-   "minSpend": 200,
-   "validUntil": "2026-12-01",
-   "selectedOnly": false,
-   "shop": "New-era Brasil",
-   "keyword": "",
-   "link": "https://www.mercadolivre.com.br/cupons"
-  },
-  {
-   "platform": "ml",
-   "title": "15% OFF em Aquáticos",
-   "code": "",
-   "type": "percent",
-   "value": 15,
-   "maxDiscount": 130,
-   "minSpend": 499,
-   "validUntil": "2026-11-30",
-   "selectedOnly": true,
-   "shop": "",
-   "keyword": "Aquáticos",
-   "link": "https://www.mercadolivre.com.br/cupons"
-  },
-  {
-   "platform": "ml",
    "title": "R$200 OFF em Informática",
    "code": "",
    "type": "fixed",
@@ -1188,16 +1160,58 @@
   },
   {
    "platform": "ml",
-   "title": "R$145 OFF em CONSOLE",
+   "title": "R$140 OFF Bike Elétrica",
    "code": "",
    "type": "fixed",
-   "value": 145,
-   "maxDiscount": 145,
-   "minSpend": 2000,
+   "value": 140,
+   "maxDiscount": 140,
+   "minSpend": 2899,
    "validUntil": "2026-11-30",
    "selectedOnly": true,
    "shop": "",
-   "keyword": "CONSOLE",
+   "keyword": "Bike Elétrica",
+   "link": "https://www.mercadolivre.com.br/cupons"
+  },
+  {
+   "platform": "ml",
+   "title": "10% OFF ELETROPORTATEIS",
+   "code": "",
+   "type": "percent",
+   "value": 10,
+   "maxDiscount": 147,
+   "minSpend": 500,
+   "validUntil": "2026-11-30",
+   "selectedOnly": true,
+   "shop": "",
+   "keyword": "ELETROPORTATEIS",
+   "link": "https://www.mercadolivre.com.br/cupons"
+  },
+  {
+   "platform": "ml",
+   "title": "10% OFF ELETROPORTATEIS",
+   "code": "",
+   "type": "percent",
+   "value": 10,
+   "maxDiscount": 147,
+   "minSpend": 500,
+   "validUntil": "2026-11-30",
+   "selectedOnly": true,
+   "shop": "",
+   "keyword": "ELETROPORTATEIS",
+   "link": "https://www.mercadolivre.com.br/cupons"
+  },
+  {
+   "platform": "ml",
+   "title": "10% OFF ELETROPORTATEIS",
+   "code": "",
+   "type": "percent",
+   "value": 10,
+   "maxDiscount": 147,
+   "minSpend": 500,
+   "validUntil": "2026-11-30",
+   "selectedOnly": true,
+   "shop": "",
+   "keyword": "ELETROPORTATEIS",
    "link": "https://www.mercadolivre.com.br/cupons"
   },
   {
@@ -1212,20 +1226,6 @@
    "selectedOnly": true,
    "shop": "",
    "keyword": "CONSOLE",
-   "link": "https://www.mercadolivre.com.br/cupons"
-  },
-  {
-   "platform": "ml",
-   "title": "R$40 OFF MÓVEIS PARA CASA",
-   "code": "",
-   "type": "fixed",
-   "value": 40,
-   "maxDiscount": 40,
-   "minSpend": 395,
-   "validUntil": "2026-11-30",
-   "selectedOnly": true,
-   "shop": "",
-   "keyword": "MÓVEIS PARA CASA",
    "link": "https://www.mercadolivre.com.br/cupons"
   },
   {
@@ -1244,16 +1244,16 @@
   },
   {
    "platform": "ml",
-   "title": "10% OFF LIMPEZAOFF",
+   "title": "10% OFF em Fornos e Fogões",
    "code": "",
    "type": "percent",
    "value": 10,
    "maxDiscount": 200,
-   "minSpend": 1000,
+   "minSpend": 399,
    "validUntil": "2026-11-30",
    "selectedOnly": true,
    "shop": "",
-   "keyword": "LIMPEZAOFF",
+   "keyword": "Fornos e Fogões",
    "link": "https://www.mercadolivre.com.br/cupons"
   },
   {
