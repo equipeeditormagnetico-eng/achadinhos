@@ -1,9 +1,92 @@
 {
  "store": "Comprinhas DaBru",
  "groupInviteUrl": "https://chat.whatsapp.com/CBpE5RWCf9c3JlpqDLDjq4",
- "updatedAt": "2026-11-30T11:14:58.784Z",
+ "updatedAt": "2026-11-30T15:00:01.410Z",
  "products": [
   {
+   "discount": 50,
+   "id": "ml-MLB24310715",
+   "image": "https://http2.mlstatic.com/D_Q_NP_2X_877365-MLA84540253096_052025-AB.webp",
+   "itemId": "MLB24310715",
+   "link": "https://meli.la/2Vg8cRd",
+   "name": "O Boticário Glamour Midnight Feminino Colônia desodorante Spray 75ml",
+   "oldPrice": 199.9,
+   "platform": "ml",
+   "pooledAt": 1796037396239,
+   "price": 99.9,
+   "rating": 4.7,
+   "sales": 10000,
+   "shop": "",
+   "addedAt": 1796050801374
+  },
+  {
+   "discount": 18,
+   "id": "shopee-21299304045",
+   "image": "https://down-br.img.susercontent.com/file/br-11134207-81z1k-mh53pkt0cjyc3b",
+   "itemId": "21299304045",
+   "link": "https://s.shopee.com.br/8fUIWPJJPt",
+   "name": "6 Jogo Americano Juta Vermelho - Impermeável Limpa Facil Pvc",
+   "oldPrice": 42,
+   "platform": "shopee",
+   "pooledAt": 1795881395700,
+   "price": 34.44,
+   "rating": 4.6,
+   "sales": 2000,
+   "shop": "marcela_12",
+   "shopId": "376179356",
+   "addedAt": 1796050801374
+  },
+  {
+   "discount": 52,
+   "id": "ml-MLB27525846",
+   "image": "https://http2.mlstatic.com/D_Q_NP_2X_760210-MLA95684138738_102025-AB.webp",
+   "itemId": "MLB27525846",
+   "link": "https://meli.la/14yf5et",
+   "name": "Escova Alisadora Mondial Black Gold Argan 230 Bivolt",
+   "oldPrice": 159,
+   "platform": "ml",
+   "pooledAt": 1796037475739,
+   "price": 74.79,
+   "rating": 4.6,
+   "sales": 5000,
+   "shop": "",
+   "addedAt": 1796050801374
+  },
+  {
+   "discount": 0,
+   "id": "shopee-58217546930",
+   "image": "https://down-br.img.susercontent.com/file/br-11134207-820m2-munrotnlh81s91",
+   "itemId": "58217546930",
+   "link": "https://s.shopee.com.br/7pvAuyqMFA",
+   "name": "Toalha de Lavabo Natalina Bordada Feliz Natal 30x50 cm | Toalha Decorativa de Natal",
+   "oldPrice": 0,
+   "platform": "shopee",
+   "pooledAt": 1795889037940,
+   "price": 29.9,
+   "rating": 4.7,
+   "sales": 174,
+   "shop": "Bordados Fiori",
+   "shopId": "334685215",
+   "addedAt": 1796050801374
+  },
+  {
+   "discount": 53,
+   "id": "ml-MLB2117900212",
+   "image": "https://http2.mlstatic.com/D_Q_NP_2X_817106-MLB119795933066_112026-AB.webp",
+   "itemId": "MLB2117900212",
+   "link": "https://meli.la/16xc5we",
+   "name": "Floratta Red Body Spray E Hidratante Corporal Oboticário",
+   "oldPrice": 149.9,
+   "platform": "ml",
+   "pooledAt": 1796037364910,
+   "price": 69.99,
+   "rating": 4.9,
+   "sales": 1000,
+   "shop": "",
+   "addedAt": 1796050801374
+  },
+  {
+   "addedAt": 1796037297772,
    "discount": 0,
    "id": "ml-MLB53551179",
    "image": "https://http2.mlstatic.com/D_Q_NP_2X_650319-MLA89635282113_082025-AB.webp",
@@ -16,10 +99,10 @@
    "price": 19,
    "rating": 4.5,
    "sales": 100,
-   "shop": "",
-   "addedAt": 1796037297772
+   "shop": ""
   },
   {
+   "addedAt": 1796037297772,
    "discount": 4,
    "id": "shopee-55215678831",
    "image": "https://down-br.img.susercontent.com/file/br-11134207-820mg-mto4fe7ggm4j99",
@@ -33,10 +116,10 @@
    "rating": 5,
    "sales": 203,
    "shop": "Home Landia",
-   "shopId": "647057967",
-   "addedAt": 1796037297772
+   "shopId": "647057967"
   },
   {
+   "addedAt": 1796037297772,
    "discount": 0,
    "id": "ml-MLB79376975",
    "image": "https://http2.mlstatic.com/D_Q_NP_2X_943469-MLA116218690044_092026-AB.webp",
@@ -49,10 +132,10 @@
    "price": 39.98,
    "rating": 4.6,
    "sales": 1000,
-   "shop": "",
-   "addedAt": 1796037297772
+   "shop": ""
   },
   {
+   "addedAt": 1796037297772,
    "discount": 0,
    "id": "shopee-46219244453",
    "image": "https://down-br.img.susercontent.com/file/br-11134201-820lf-mualkhulq0w004",
@@ -66,10 +149,10 @@
    "rating": 4.8,
    "sales": 1000,
    "shop": "mundo3dloja",
-   "shopId": "400322358",
-   "addedAt": 1796037297772
+   "shopId": "400322358"
   },
   {
+   "addedAt": 1796037297772,
    "discount": 5,
    "id": "shopee-58220674949",
    "image": "https://down-br.img.susercontent.com/file/br-11134207-820la-mue774twobgg7d",
@@ -83,8 +166,7 @@
    "rating": 4.5,
    "sales": 618,
    "shop": "Três Lunas Studio",
-   "shopId": "1561437622",
-   "addedAt": 1796037297772
+   "shopId": "1561437622"
   },
   {
    "addedAt": 1795996801700,
