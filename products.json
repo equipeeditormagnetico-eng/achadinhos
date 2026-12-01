@@ -1,9 +1,10 @@
 {
  "store": "Comprinhas DaBru",
  "groupInviteUrl": "https://chat.whatsapp.com/CBpE5RWCf9c3JlpqDLDjq4",
- "updatedAt": "2026-12-01T18:00:01.177Z",
+ "updatedAt": "2026-12-01T19:20:12.746Z",
  "products": [
   {
+   "addedAt": 1796148001144,
    "discount": 25,
    "id": "ml-MLB4860428020",
    "image": "https://http2.mlstatic.com/D_Q_NP_2X_793191-MLB109574677861_032026-AB-kit-4-sutis-com-bojo-alca-reforcada-cores-lisas-revenda.webp",
@@ -16,10 +17,10 @@
    "price": 52.03,
    "rating": 4.7,
    "sales": 100000,
-   "shop": "",
-   "addedAt": 1796148001144
+   "shop": ""
   },
   {
+   "addedAt": 1796148001144,
    "discount": 55,
    "id": "shopee-23025155762",
    "image": "https://down-br.img.susercontent.com/file/sg-11134201-825bd-muw5iewyqdca83",
@@ -33,10 +34,10 @@
    "rating": 4.9,
    "sales": 20000,
    "shop": "Britânia Oficial",
-   "shopId": "811879342",
-   "addedAt": 1796148001144
+   "shopId": "811879342"
   },
   {
+   "addedAt": 1796148001144,
    "discount": 42,
    "id": "ml-MLB3880685037",
    "image": "https://http2.mlstatic.com/D_Q_NP_2X_958782-MLB92796184970_092025-AB-pisca-pisca-natal-100-leds-10m-prova-dagua-8-funcoes-cores.webp",
@@ -49,10 +50,10 @@
    "price": 21.9,
    "rating": 4.7,
    "sales": 10000,
-   "shop": "",
-   "addedAt": 1796148001144
+   "shop": ""
   },
   {
+   "addedAt": 1796148001144,
    "discount": 28,
    "id": "shopee-20199206047",
    "image": "https://down-br.img.susercontent.com/file/sg-11134201-8258f-mudi8zi45c034a",
@@ -66,10 +67,10 @@
    "rating": 4.9,
    "sales": 100000,
    "shop": "Britânia Oficial",
-   "shopId": "811879342",
-   "addedAt": 1796148001144
+   "shopId": "811879342"
   },
   {
+   "addedAt": 1796148001144,
    "discount": 8,
    "id": "ml-MLB59872240",
    "image": "https://http2.mlstatic.com/D_Q_NP_2X_857426-MLA115342337921_072026-AB.webp",
@@ -82,8 +83,7 @@
    "price": 32.9,
    "rating": 4.8,
    "sales": 5000,
-   "shop": "",
-   "addedAt": 1796148001144
+   "shop": ""
   },
   {
    "addedAt": 1796137201280,
@@ -1420,12 +1420,12 @@
  "coupons": [
   {
    "platform": "ml",
-   "title": "R$240 OFF Móveis pra Casa",
+   "title": "R$140 OFF Móveis pra Casa",
    "code": "",
    "type": "fixed",
-   "value": 240,
-   "maxDiscount": 240,
-   "minSpend": 2000,
+   "value": 140,
+   "maxDiscount": 140,
+   "minSpend": 400,
    "validUntil": "2026-12-01",
    "selectedOnly": true,
    "shop": "",
@@ -1434,12 +1434,26 @@
   },
   {
    "platform": "ml",
-   "title": "R$240 OFF Móveis pra Casa",
+   "title": "R$110 OFF Móveis pra Casa",
    "code": "",
    "type": "fixed",
-   "value": 240,
-   "maxDiscount": 240,
-   "minSpend": 2000,
+   "value": 110,
+   "maxDiscount": 110,
+   "minSpend": 400,
+   "validUntil": "2026-12-01",
+   "selectedOnly": true,
+   "shop": "",
+   "keyword": "Móveis pra Casa",
+   "link": "https://www.mercadolivre.com.br/cupons"
+  },
+  {
+   "platform": "ml",
+   "title": "R$110 OFF Móveis pra Casa",
+   "code": "",
+   "type": "fixed",
+   "value": 110,
+   "maxDiscount": 110,
+   "minSpend": 400,
    "validUntil": "2026-12-01",
    "selectedOnly": true,
    "shop": "",
@@ -1462,6 +1476,20 @@
   },
   {
    "platform": "ml",
+   "title": "R$200 OFF em Informática",
+   "code": "",
+   "type": "fixed",
+   "value": 200,
+   "maxDiscount": 200,
+   "minSpend": 3599,
+   "validUntil": "2026-12-01",
+   "selectedOnly": true,
+   "shop": "",
+   "keyword": "Informática",
+   "link": "https://www.mercadolivre.com.br/cupons"
+  },
+  {
+   "platform": "ml",
    "title": "40% OFF",
    "code": "",
    "type": "percent",
@@ -1486,34 +1514,6 @@
    "selectedOnly": false,
    "shop": "New-era Brasil",
    "keyword": "",
-   "link": "https://www.mercadolivre.com.br/cupons"
-  },
-  {
-   "platform": "ml",
-   "title": "R$180 OFF Móveis pra Casa",
-   "code": "",
-   "type": "fixed",
-   "value": 180,
-   "maxDiscount": 180,
-   "minSpend": 1600,
-   "validUntil": "2026-12-01",
-   "selectedOnly": true,
-   "shop": "",
-   "keyword": "Móveis pra Casa",
-   "link": "https://www.mercadolivre.com.br/cupons"
-  },
-  {
-   "platform": "ml",
-   "title": "R$180 OFF Móveis pra Casa",
-   "code": "",
-   "type": "fixed",
-   "value": 180,
-   "maxDiscount": 180,
-   "minSpend": 1600,
-   "validUntil": "2026-12-01",
-   "selectedOnly": true,
-   "shop": "",
-   "keyword": "Móveis pra Casa",
    "link": "https://www.mercadolivre.com.br/cupons"
   },
   {
@@ -1528,34 +1528,6 @@
    "selectedOnly": true,
    "shop": "",
    "keyword": "Informática",
-   "link": "https://www.mercadolivre.com.br/cupons"
-  },
-  {
-   "platform": "ml",
-   "title": "R$130 OFF MÓVEIS PARA CASA",
-   "code": "",
-   "type": "fixed",
-   "value": 130,
-   "maxDiscount": 130,
-   "minSpend": 1100,
-   "validUntil": "2026-12-01",
-   "selectedOnly": true,
-   "shop": "",
-   "keyword": "MÓVEIS PARA CASA",
-   "link": "https://www.mercadolivre.com.br/cupons"
-  },
-  {
-   "platform": "ml",
-   "title": "R$130 OFF MÓVEIS PARA CASA",
-   "code": "",
-   "type": "fixed",
-   "value": 130,
-   "maxDiscount": 130,
-   "minSpend": 1100,
-   "validUntil": "2026-12-01",
-   "selectedOnly": true,
-   "shop": "",
-   "keyword": "MÓVEIS PARA CASA",
    "link": "https://www.mercadolivre.com.br/cupons"
   },
   {
@@ -1588,6 +1560,20 @@
   },
   {
    "platform": "ml",
+   "title": "40% OFF em Doces",
+   "code": "",
+   "type": "percent",
+   "value": 40,
+   "maxDiscount": 40,
+   "minSpend": 59,
+   "validUntil": "2026-12-09",
+   "selectedOnly": true,
+   "shop": "",
+   "keyword": "Doces",
+   "link": "https://www.mercadolivre.com.br/cupons"
+  },
+  {
+   "platform": "ml",
    "title": "15% OFF BOSCH",
    "code": "",
    "type": "percent",
@@ -1612,6 +1598,20 @@
    "selectedOnly": true,
    "shop": "",
    "keyword": "ADIDAS",
+   "link": "https://www.mercadolivre.com.br/cupons"
+  },
+  {
+   "platform": "ml",
+   "title": "R$80 OFF em KER",
+   "code": "",
+   "type": "fixed",
+   "value": 80,
+   "maxDiscount": 80,
+   "minSpend": 599,
+   "validUntil": "2026-12-12",
+   "selectedOnly": true,
+   "shop": "",
+   "keyword": "KER",
    "link": "https://www.mercadolivre.com.br/cupons"
   },
   {
